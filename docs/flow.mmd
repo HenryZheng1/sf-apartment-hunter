@@ -1,0 +1,47 @@
+flowchart TD
+    U(["User message"]) --> IG{"input_guard<br/>empty / too long / fair housing /<br/>privacy / injection phrasing"}
+    IG -- block or redirect --> REF["Refusal or redirect reply"]
+    IG -->|"continue, injected sentences removed"| LM["load_memory"]
+    PROFILE[("SQLite: profile,<br/>messages, events")] -. read .-> LM
+    LM --> RT{"route<br/>LLM structured output:<br/>intent + confidence + safety"}
+    RT -- safety flag --> REF
+    RT -- low confidence --> CQ["One clarifying question"]
+    RT -- help --> HELP["What the agent can do"]
+    RT -- out_of_scope --> REF
+    RT -->|"search / refine"| PF["parse_filters<br/>LLM to ParsedQuery,<br/>merged with profile"]
+    RT -- listing_question --> TL["Bounded tool loop<br/>up to 4 calls: get_commute,<br/>get_building_record,<br/>get_deal_rating"]
+    RT -- draft_inquiry --> DR{"scam_level high?"}
+
+    PF --> V{"validate<br/>Pydantic bounds, min > max,<br/>unknown neighborhood or place,<br/>conflicting statements"}
+    V -- ambiguous or contradictory --> CQ
+    V -- ok --> SP["save_profile"]
+    SP -. write .-> PROFILE
+    SP --> T1[["tool: search_listings<br/>parameterized SQL + scam re-check"]]
+    CHROMA[("Chroma: description<br/>embeddings")] -. similarity for soft prefs .-> T1
+    T1 --> C{"commute set?"}
+    C -- yes --> T2[["tool: get_commute<br/>built-in places, Google, or estimate"]]
+    C -- no --> N{"any results?"}
+    T2 --> N
+    N -- 0 results --> RX["relax each filter once,<br/>report which helps most"]
+    N -- yes --> T3[["tool: get_building_record<br/>and get_deal_rating, top 30"]]
+    T3 --> RK["rank<br/>deterministic weighted score"]
+    RK --> SUM["summarize top 10<br/>LLM, listing text in listing_data tags"]
+
+    DR -- yes --> REF
+    DR -- no --> DRAFT["Draft to the listing's own contact<br/>shown, never sent"]
+
+    SUM --> OG{"output_guard"}
+    RX --> OG
+    TL --> OG
+    DRAFT --> OG
+    HELP --> OG
+    CQ --> OG
+    REF --> OG
+    OG -->|"re-check hard filters, drop violators<br/>unknown listing ids: regenerate once, then template<br/>drafts: no payment or extra personal info"| RESP["respond"]
+    RESP -. write messages, results, events .-> PROFILE
+    RESP --> DONE(["Exactly one reply: answer, clarifying question, or refusal"])
+
+    CAP[/"Per turn: 8 tool calls, 45 s.<br/>Each tool: 10 s timeout, 1 retry, fallback.<br/>Any exception: logged, friendly error."/] -.-> T1
+    CAP -.-> T2
+    CAP -.-> T3
+    CAP -.-> TL

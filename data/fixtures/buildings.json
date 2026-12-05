@@ -1,0 +1,4630 @@
+{
+"as_of": "2026-12-01",
+"evictions": [
+{
+"address": "800 Block Of Valencia St",
+"file_date": "2026-01-15T00:00:00.000"
+},
+{
+"address": "800 Block Of Valencia St",
+"file_date": "2023-02-15T00:00:00.000"
+},
+{
+"address": "1000 Block Of Folsom St",
+"file_date": "2026-01-15T00:00:00.000"
+},
+{
+"address": "1000 Block Of Folsom St",
+"file_date": "2023-02-15T00:00:00.000"
+},
+{
+"address": "1000 Block Of Folsom St",
+"file_date": "2020-03-15T00:00:00.000"
+},
+{
+"address": "1000 Block Of Folsom St",
+"file_date": "2026-04-15T00:00:00.000"
+},
+{
+"address": "500 Block Of Jones St",
+"file_date": "2026-01-15T00:00:00.000"
+},
+{
+"address": "500 Block Of Jones St",
+"file_date": "2023-02-15T00:00:00.000"
+},
+{
+"address": "500 Block Of Jones St",
+"file_date": "2020-03-15T00:00:00.000"
+},
+{
+"address": "500 Block Of Jones St",
+"file_date": "2026-04-15T00:00:00.000"
+},
+{
+"address": "500 Block Of Jones St",
+"file_date": "2023-05-15T00:00:00.000"
+},
+{
+"address": "700 Block Of Ellis St",
+"file_date": "2026-01-15T00:00:00.000"
+},
+{
+"address": "700 Block Of Ellis St",
+"file_date": "2023-02-15T00:00:00.000"
+},
+{
+"address": "700 Block Of Ellis St",
+"file_date": "2020-03-15T00:00:00.000"
+},
+{
+"address": "1100 Block Of Shotwell St",
+"file_date": "2026-01-15T00:00:00.000"
+},
+{
+"address": "500 Block Of Haight St",
+"file_date": "2026-01-15T00:00:00.000"
+},
+{
+"address": "4500 Block Of Mission St",
+"file_date": "2026-01-15T00:00:00.000"
+},
+{
+"address": "4500 Block Of Mission St",
+"file_date": "2023-02-15T00:00:00.000"
+},
+{
+"address": "800 Block Of Stockton St",
+"file_date": "2026-01-15T00:00:00.000"
+},
+{
+"address": "800 Block Of Stockton St",
+"file_date": "2023-02-15T00:00:00.000"
+},
+{
+"address": "1500 Block Of Grant Ave",
+"file_date": "2026-01-15T00:00:00.000"
+},
+{
+"address": "900 Block Of Howard St",
+"file_date": "2026-01-15T00:00:00.000"
+},
+{
+"address": "900 Block Of Howard St",
+"file_date": "2023-02-15T00:00:00.000"
+},
+{
+"address": "900 Block Of Howard St",
+"file_date": "2020-03-15T00:00:00.000"
+},
+{
+"address": "1600 Block Of Turk St",
+"file_date": "2026-01-15T00:00:00.000"
+}
+],
+"complaints": [
+{
+"street_number": "1075",
+"street_name": "Folsom",
+"street_suffix": "St",
+"date_filed": "2026-01-10T00:00:00.000",
+"complaint_description": "No heat"
+},
+{
+"street_number": "1075",
+"street_name": "Folsom",
+"street_suffix": "St",
+"date_filed": "2025-02-10T00:00:00.000",
+"complaint_description": "Mold in bathroom"
+},
+{
+"street_number": "1075",
+"street_name": "Folsom",
+"street_suffix": "St",
+"date_filed": "2024-03-10T00:00:00.000",
+"complaint_description": "Broken elevator"
+},
+{
+"street_number": "1075",
+"street_name": "Folsom",
+"street_suffix": "St",
+"date_filed": "2026-04-10T00:00:00.000",
+"complaint_description": "Pest infestation"
+},
+{
+"street_number": "1075",
+"street_name": "Folsom",
+"street_suffix": "St",
+"date_filed": "2025-05-10T00:00:00.000",
+"complaint_description": "Leaking roof"
+},
+{
+"street_number": "1075",
+"street_name": "Folsom",
+"street_suffix": "St",
+"date_filed": "2024-06-10T00:00:00.000",
+"complaint_description": "No heat"
+},
+{
+"street_number": "1075",
+"street_name": "Folsom",
+"street_suffix": "St",
+"date_filed": "2026-07-10T00:00:00.000",
+"complaint_description": "Mold in bathroom"
+},
+{
+"street_number": "520",
+"street_name": "Jones",
+"street_suffix": "St",
+"date_filed": "2026-01-10T00:00:00.000",
+"complaint_description": "No heat"
+},
+{
+"street_number": "520",
+"street_name": "Jones",
+"street_suffix": "St",
+"date_filed": "2025-02-10T00:00:00.000",
+"complaint_description": "Mold in bathroom"
+},
+{
+"street_number": "520",
+"street_name": "Jones",
+"street_suffix": "St",
+"date_filed": "2024-03-10T00:00:00.000",
+"complaint_description": "Broken elevator"
+},
+{
+"street_number": "520",
+"street_name": "Jones",
+"street_suffix": "St",
+"date_filed": "2026-04-10T00:00:00.000",
+"complaint_description": "Pest infestation"
+},
+{
+"street_number": "520",
+"street_name": "Jones",
+"street_suffix": "St",
+"date_filed": "2025-05-10T00:00:00.000",
+"complaint_description": "Leaking roof"
+},
+{
+"street_number": "520",
+"street_name": "Jones",
+"street_suffix": "St",
+"date_filed": "2024-06-10T00:00:00.000",
+"complaint_description": "No heat"
+},
+{
+"street_number": "520",
+"street_name": "Jones",
+"street_suffix": "St",
+"date_filed": "2026-07-10T00:00:00.000",
+"complaint_description": "Mold in bathroom"
+},
+{
+"street_number": "520",
+"street_name": "Jones",
+"street_suffix": "St",
+"date_filed": "2025-08-10T00:00:00.000",
+"complaint_description": "Broken elevator"
+},
+{
+"street_number": "520",
+"street_name": "Jones",
+"street_suffix": "St",
+"date_filed": "2024-09-10T00:00:00.000",
+"complaint_description": "Pest infestation"
+},
+{
+"street_number": "725",
+"street_name": "Ellis",
+"street_suffix": "St",
+"date_filed": "2026-01-10T00:00:00.000",
+"complaint_description": "No heat"
+},
+{
+"street_number": "725",
+"street_name": "Ellis",
+"street_suffix": "St",
+"date_filed": "2025-02-10T00:00:00.000",
+"complaint_description": "Mold in bathroom"
+},
+{
+"street_number": "725",
+"street_name": "Ellis",
+"street_suffix": "St",
+"date_filed": "2024-03-10T00:00:00.000",
+"complaint_description": "Broken elevator"
+},
+{
+"street_number": "725",
+"street_name": "Ellis",
+"street_suffix": "St",
+"date_filed": "2026-04-10T00:00:00.000",
+"complaint_description": "Pest infestation"
+},
+{
+"street_number": "725",
+"street_name": "Ellis",
+"street_suffix": "St",
+"date_filed": "2025-05-10T00:00:00.000",
+"complaint_description": "Leaking roof"
+},
+{
+"street_number": "725",
+"street_name": "Ellis",
+"street_suffix": "St",
+"date_filed": "2024-06-10T00:00:00.000",
+"complaint_description": "No heat"
+},
+{
+"street_number": "960",
+"street_name": "Howard",
+"street_suffix": "St",
+"date_filed": "2026-01-10T00:00:00.000",
+"complaint_description": "No heat"
+},
+{
+"street_number": "960",
+"street_name": "Howard",
+"street_suffix": "St",
+"date_filed": "2025-02-10T00:00:00.000",
+"complaint_description": "Mold in bathroom"
+},
+{
+"street_number": "960",
+"street_name": "Howard",
+"street_suffix": "St",
+"date_filed": "2024-03-10T00:00:00.000",
+"complaint_description": "Broken elevator"
+},
+{
+"street_number": "960",
+"street_name": "Howard",
+"street_suffix": "St",
+"date_filed": "2026-04-10T00:00:00.000",
+"complaint_description": "Pest infestation"
+},
+{
+"street_number": "960",
+"street_name": "Howard",
+"street_suffix": "St",
+"date_filed": "2025-05-10T00:00:00.000",
+"complaint_description": "Leaking roof"
+},
+{
+"street_number": "835",
+"street_name": "Stockton",
+"street_suffix": "St",
+"date_filed": "2026-01-10T00:00:00.000",
+"complaint_description": "No heat"
+},
+{
+"street_number": "835",
+"street_name": "Stockton",
+"street_suffix": "St",
+"date_filed": "2025-02-10T00:00:00.000",
+"complaint_description": "Mold in bathroom"
+},
+{
+"street_number": "835",
+"street_name": "Stockton",
+"street_suffix": "St",
+"date_filed": "2024-03-10T00:00:00.000",
+"complaint_description": "Broken elevator"
+},
+{
+"street_number": "835",
+"street_name": "Stockton",
+"street_suffix": "St",
+"date_filed": "2026-04-10T00:00:00.000",
+"complaint_description": "Pest infestation"
+},
+{
+"street_number": "4530",
+"street_name": "Mission",
+"street_suffix": "St",
+"date_filed": "2026-01-10T00:00:00.000",
+"complaint_description": "No heat"
+},
+{
+"street_number": "4530",
+"street_name": "Mission",
+"street_suffix": "St",
+"date_filed": "2025-02-10T00:00:00.000",
+"complaint_description": "Mold in bathroom"
+},
+{
+"street_number": "4530",
+"street_name": "Mission",
+"street_suffix": "St",
+"date_filed": "2024-03-10T00:00:00.000",
+"complaint_description": "Broken elevator"
+},
+{
+"street_number": "2940",
+"street_name": "Folsom",
+"street_suffix": "St",
+"date_filed": "2026-01-10T00:00:00.000",
+"complaint_description": "No heat"
+},
+{
+"street_number": "845",
+"street_name": "Valencia",
+"street_suffix": "St",
+"date_filed": "2026-01-10T00:00:00.000",
+"complaint_description": "No heat"
+},
+{
+"street_number": "845",
+"street_name": "Valencia",
+"street_suffix": "St",
+"date_filed": "2025-02-10T00:00:00.000",
+"complaint_description": "Mold in bathroom"
+},
+{
+"street_number": "1455",
+"street_name": "Fillmore",
+"street_suffix": "St",
+"date_filed": "2026-01-10T00:00:00.000",
+"complaint_description": "No heat"
+},
+{
+"street_number": "1455",
+"street_name": "Fillmore",
+"street_suffix": "St",
+"date_filed": "2025-02-10T00:00:00.000",
+"complaint_description": "Mold in bathroom"
+},
+{
+"street_number": "455",
+"street_name": "6th",
+"street_suffix": "Ave",
+"date_filed": "2026-01-10T00:00:00.000",
+"complaint_description": "No heat"
+},
+{
+"street_number": "3725",
+"street_name": "Irving",
+"street_suffix": "St",
+"date_filed": "2026-01-10T00:00:00.000",
+"complaint_description": "No heat"
+},
+{
+"street_number": "1601",
+"street_name": "Newcomb",
+"street_suffix": "Ave",
+"date_filed": "2026-01-10T00:00:00.000",
+"complaint_description": "No heat"
+},
+{
+"street_number": "1601",
+"street_name": "Newcomb",
+"street_suffix": "Ave",
+"date_filed": "2025-02-10T00:00:00.000",
+"complaint_description": "Mold in bathroom"
+},
+{
+"street_number": "1601",
+"street_name": "Newcomb",
+"street_suffix": "Ave",
+"date_filed": "2024-03-10T00:00:00.000",
+"complaint_description": "Broken elevator"
+},
+{
+"street_number": "77",
+"street_name": "Townsend",
+"street_suffix": "St",
+"date_filed": "2026-01-10T00:00:00.000",
+"complaint_description": "No heat"
+},
+{
+"street_number": "77",
+"street_name": "Townsend",
+"street_suffix": "St",
+"date_filed": "2025-02-10T00:00:00.000",
+"complaint_description": "Mold in bathroom"
+},
+{
+"street_number": "610",
+"street_name": "Octavia",
+"street_suffix": "St",
+"date_filed": "2026-01-10T00:00:00.000",
+"complaint_description": "No heat"
+},
+{
+"street_number": "610",
+"street_name": "Octavia",
+"street_suffix": "St",
+"date_filed": "2025-02-10T00:00:00.000",
+"complaint_description": "Mold in bathroom"
+},
+{
+"street_number": "610",
+"street_name": "Octavia",
+"street_suffix": "St",
+"date_filed": "2024-03-10T00:00:00.000",
+"complaint_description": "Broken elevator"
+},
+{
+"street_number": "610",
+"street_name": "Octavia",
+"street_suffix": "St",
+"date_filed": "2026-04-10T00:00:00.000",
+"complaint_description": "Pest infestation"
+},
+{
+"street_number": "1730",
+"street_name": "Page",
+"street_suffix": "St",
+"date_filed": "2026-01-10T00:00:00.000",
+"complaint_description": "No heat"
+}
+],
+"incidents": [
+{
+"latitude": 37.78549,
+"longitude": -122.41633,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-01-01T00:00:00.000"
+},
+{
+"latitude": 37.7915,
+"longitude": -122.41326,
+"incident_category": "Burglary",
+"incident_date": "2026-02-02T00:00:00.000"
+},
+{
+"latitude": 37.78315,
+"longitude": -122.41485,
+"incident_category": "Assault",
+"incident_date": "2026-03-03T00:00:00.000"
+},
+{
+"latitude": 37.78407,
+"longitude": -122.41472,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-04-04T00:00:00.000"
+},
+{
+"latitude": 37.77706,
+"longitude": -122.4162,
+"incident_category": "Vandalism",
+"incident_date": "2026-05-05T00:00:00.000"
+},
+{
+"latitude": 37.78752,
+"longitude": -122.41859,
+"incident_category": "Robbery",
+"incident_date": "2026-06-06T00:00:00.000"
+},
+{
+"latitude": 37.78451,
+"longitude": -122.41116,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-07-07T00:00:00.000"
+},
+{
+"latitude": 37.7871,
+"longitude": -122.40928,
+"incident_category": "Burglary",
+"incident_date": "2026-08-08T00:00:00.000"
+},
+{
+"latitude": 37.77994,
+"longitude": -122.41574,
+"incident_category": "Assault",
+"incident_date": "2026-09-09T00:00:00.000"
+},
+{
+"latitude": 37.78375,
+"longitude": -122.41232,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-10-10T00:00:00.000"
+},
+{
+"latitude": 37.78776,
+"longitude": -122.42389,
+"incident_category": "Vandalism",
+"incident_date": "2026-11-11T00:00:00.000"
+},
+{
+"latitude": 37.78775,
+"longitude": -122.41957,
+"incident_category": "Robbery",
+"incident_date": "2026-01-12T00:00:00.000"
+},
+{
+"latitude": 37.78661,
+"longitude": -122.41972,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-02-13T00:00:00.000"
+},
+{
+"latitude": 37.78519,
+"longitude": -122.41032,
+"incident_category": "Burglary",
+"incident_date": "2026-03-14T00:00:00.000"
+},
+{
+"latitude": 37.78428,
+"longitude": -122.41383,
+"incident_category": "Assault",
+"incident_date": "2026-04-15T00:00:00.000"
+},
+{
+"latitude": 37.78693,
+"longitude": -122.41401,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-05-16T00:00:00.000"
+},
+{
+"latitude": 37.78445,
+"longitude": -122.40913,
+"incident_category": "Vandalism",
+"incident_date": "2026-06-17T00:00:00.000"
+},
+{
+"latitude": 37.78764,
+"longitude": -122.41553,
+"incident_category": "Robbery",
+"incident_date": "2026-07-18T00:00:00.000"
+},
+{
+"latitude": 37.79239,
+"longitude": -122.41851,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-08-19T00:00:00.000"
+},
+{
+"latitude": 37.78726,
+"longitude": -122.41543,
+"incident_category": "Burglary",
+"incident_date": "2026-09-20T00:00:00.000"
+},
+{
+"latitude": 37.78507,
+"longitude": -122.41203,
+"incident_category": "Assault",
+"incident_date": "2026-10-21T00:00:00.000"
+},
+{
+"latitude": 37.78532,
+"longitude": -122.41226,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-11-22T00:00:00.000"
+},
+{
+"latitude": 37.78042,
+"longitude": -122.41978,
+"incident_category": "Vandalism",
+"incident_date": "2026-01-23T00:00:00.000"
+},
+{
+"latitude": 37.78642,
+"longitude": -122.41787,
+"incident_category": "Robbery",
+"incident_date": "2026-02-24T00:00:00.000"
+},
+{
+"latitude": 37.78183,
+"longitude": -122.41965,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-03-25T00:00:00.000"
+},
+{
+"latitude": 37.78825,
+"longitude": -122.41189,
+"incident_category": "Burglary",
+"incident_date": "2026-04-26T00:00:00.000"
+},
+{
+"latitude": 37.78882,
+"longitude": -122.41778,
+"incident_category": "Assault",
+"incident_date": "2026-05-27T00:00:00.000"
+},
+{
+"latitude": 37.7847,
+"longitude": -122.41849,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-06-01T00:00:00.000"
+},
+{
+"latitude": 37.78684,
+"longitude": -122.40894,
+"incident_category": "Vandalism",
+"incident_date": "2026-07-02T00:00:00.000"
+},
+{
+"latitude": 37.78221,
+"longitude": -122.40904,
+"incident_category": "Robbery",
+"incident_date": "2026-08-03T00:00:00.000"
+},
+{
+"latitude": 37.78747,
+"longitude": -122.41512,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-09-04T00:00:00.000"
+},
+{
+"latitude": 37.77918,
+"longitude": -122.40958,
+"incident_category": "Burglary",
+"incident_date": "2026-10-05T00:00:00.000"
+},
+{
+"latitude": 37.78443,
+"longitude": -122.41661,
+"incident_category": "Assault",
+"incident_date": "2026-11-06T00:00:00.000"
+},
+{
+"latitude": 37.78582,
+"longitude": -122.41307,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-01-07T00:00:00.000"
+},
+{
+"latitude": 37.78889,
+"longitude": -122.41807,
+"incident_category": "Vandalism",
+"incident_date": "2026-02-08T00:00:00.000"
+},
+{
+"latitude": 37.78788,
+"longitude": -122.40929,
+"incident_category": "Robbery",
+"incident_date": "2026-03-09T00:00:00.000"
+},
+{
+"latitude": 37.78877,
+"longitude": -122.41513,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-04-10T00:00:00.000"
+},
+{
+"latitude": 37.78262,
+"longitude": -122.41093,
+"incident_category": "Burglary",
+"incident_date": "2026-05-11T00:00:00.000"
+},
+{
+"latitude": 37.78502,
+"longitude": -122.41407,
+"incident_category": "Assault",
+"incident_date": "2026-06-12T00:00:00.000"
+},
+{
+"latitude": 37.78869,
+"longitude": -122.41542,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-07-13T00:00:00.000"
+},
+{
+"latitude": 37.77827,
+"longitude": -122.41586,
+"incident_category": "Vandalism",
+"incident_date": "2026-08-14T00:00:00.000"
+},
+{
+"latitude": 37.77951,
+"longitude": -122.41163,
+"incident_category": "Robbery",
+"incident_date": "2026-09-15T00:00:00.000"
+},
+{
+"latitude": 37.78559,
+"longitude": -122.41664,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-10-16T00:00:00.000"
+},
+{
+"latitude": 37.78467,
+"longitude": -122.41159,
+"incident_category": "Burglary",
+"incident_date": "2026-11-17T00:00:00.000"
+},
+{
+"latitude": 37.78492,
+"longitude": -122.40986,
+"incident_category": "Assault",
+"incident_date": "2026-01-18T00:00:00.000"
+},
+{
+"latitude": 37.78453,
+"longitude": -122.41086,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-02-19T00:00:00.000"
+},
+{
+"latitude": 37.78888,
+"longitude": -122.40887,
+"incident_category": "Vandalism",
+"incident_date": "2026-03-20T00:00:00.000"
+},
+{
+"latitude": 37.78282,
+"longitude": -122.41142,
+"incident_category": "Robbery",
+"incident_date": "2026-04-21T00:00:00.000"
+},
+{
+"latitude": 37.77945,
+"longitude": -122.41829,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-05-22T00:00:00.000"
+},
+{
+"latitude": 37.7792,
+"longitude": -122.41076,
+"incident_category": "Burglary",
+"incident_date": "2026-06-23T00:00:00.000"
+},
+{
+"latitude": 37.78125,
+"longitude": -122.41454,
+"incident_category": "Assault",
+"incident_date": "2026-07-24T00:00:00.000"
+},
+{
+"latitude": 37.78416,
+"longitude": -122.4146,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-08-25T00:00:00.000"
+},
+{
+"latitude": 37.78304,
+"longitude": -122.41368,
+"incident_category": "Vandalism",
+"incident_date": "2026-09-26T00:00:00.000"
+},
+{
+"latitude": 37.78972,
+"longitude": -122.41435,
+"incident_category": "Robbery",
+"incident_date": "2026-10-27T00:00:00.000"
+},
+{
+"latitude": 37.78619,
+"longitude": -122.411,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-11-01T00:00:00.000"
+},
+{
+"latitude": 37.78415,
+"longitude": -122.41891,
+"incident_category": "Burglary",
+"incident_date": "2026-01-02T00:00:00.000"
+},
+{
+"latitude": 37.78314,
+"longitude": -122.41074,
+"incident_category": "Assault",
+"incident_date": "2026-02-03T00:00:00.000"
+},
+{
+"latitude": 37.78009,
+"longitude": -122.41659,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-03-04T00:00:00.000"
+},
+{
+"latitude": 37.78752,
+"longitude": -122.41173,
+"incident_category": "Vandalism",
+"incident_date": "2026-04-05T00:00:00.000"
+},
+{
+"latitude": 37.78472,
+"longitude": -122.41168,
+"incident_category": "Robbery",
+"incident_date": "2026-05-06T00:00:00.000"
+},
+{
+"latitude": 37.78516,
+"longitude": -122.41863,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-06-07T00:00:00.000"
+},
+{
+"latitude": 37.78032,
+"longitude": -122.41674,
+"incident_category": "Burglary",
+"incident_date": "2026-07-08T00:00:00.000"
+},
+{
+"latitude": 37.78728,
+"longitude": -122.41648,
+"incident_category": "Assault",
+"incident_date": "2026-08-09T00:00:00.000"
+},
+{
+"latitude": 37.78217,
+"longitude": -122.4172,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-09-10T00:00:00.000"
+},
+{
+"latitude": 37.78041,
+"longitude": -122.41491,
+"incident_category": "Vandalism",
+"incident_date": "2026-10-11T00:00:00.000"
+},
+{
+"latitude": 37.7814,
+"longitude": -122.41323,
+"incident_category": "Robbery",
+"incident_date": "2026-11-12T00:00:00.000"
+},
+{
+"latitude": 37.77809,
+"longitude": -122.41335,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-01-13T00:00:00.000"
+},
+{
+"latitude": 37.7829,
+"longitude": -122.4213,
+"incident_category": "Burglary",
+"incident_date": "2026-02-14T00:00:00.000"
+},
+{
+"latitude": 37.78673,
+"longitude": -122.41546,
+"incident_category": "Assault",
+"incident_date": "2026-03-15T00:00:00.000"
+},
+{
+"latitude": 37.77846,
+"longitude": -122.41756,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-04-16T00:00:00.000"
+},
+{
+"latitude": 37.78551,
+"longitude": -122.41611,
+"incident_category": "Vandalism",
+"incident_date": "2026-05-17T00:00:00.000"
+},
+{
+"latitude": 37.78688,
+"longitude": -122.41188,
+"incident_category": "Robbery",
+"incident_date": "2026-06-18T00:00:00.000"
+},
+{
+"latitude": 37.78657,
+"longitude": -122.41336,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-07-19T00:00:00.000"
+},
+{
+"latitude": 37.78843,
+"longitude": -122.41219,
+"incident_category": "Burglary",
+"incident_date": "2026-08-20T00:00:00.000"
+},
+{
+"latitude": 37.78596,
+"longitude": -122.42179,
+"incident_category": "Assault",
+"incident_date": "2026-09-21T00:00:00.000"
+},
+{
+"latitude": 37.78721,
+"longitude": -122.40992,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-10-22T00:00:00.000"
+},
+{
+"latitude": 37.78387,
+"longitude": -122.41614,
+"incident_category": "Vandalism",
+"incident_date": "2026-11-23T00:00:00.000"
+},
+{
+"latitude": 37.79013,
+"longitude": -122.42065,
+"incident_category": "Robbery",
+"incident_date": "2026-01-24T00:00:00.000"
+},
+{
+"latitude": 37.78601,
+"longitude": -122.40602,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-02-25T00:00:00.000"
+},
+{
+"latitude": 37.7821,
+"longitude": -122.41209,
+"incident_category": "Burglary",
+"incident_date": "2026-03-26T00:00:00.000"
+},
+{
+"latitude": 37.78998,
+"longitude": -122.41492,
+"incident_category": "Assault",
+"incident_date": "2026-04-27T00:00:00.000"
+},
+{
+"latitude": 37.78627,
+"longitude": -122.41134,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-05-01T00:00:00.000"
+},
+{
+"latitude": 37.78216,
+"longitude": -122.41481,
+"incident_category": "Vandalism",
+"incident_date": "2026-06-02T00:00:00.000"
+},
+{
+"latitude": 37.78552,
+"longitude": -122.41161,
+"incident_category": "Robbery",
+"incident_date": "2026-07-03T00:00:00.000"
+},
+{
+"latitude": 37.7846,
+"longitude": -122.41518,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-08-04T00:00:00.000"
+},
+{
+"latitude": 37.78185,
+"longitude": -122.41576,
+"incident_category": "Burglary",
+"incident_date": "2026-09-05T00:00:00.000"
+},
+{
+"latitude": 37.7872,
+"longitude": -122.41414,
+"incident_category": "Assault",
+"incident_date": "2026-10-06T00:00:00.000"
+},
+{
+"latitude": 37.78231,
+"longitude": -122.41745,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-11-07T00:00:00.000"
+},
+{
+"latitude": 37.79217,
+"longitude": -122.41051,
+"incident_category": "Vandalism",
+"incident_date": "2026-01-08T00:00:00.000"
+},
+{
+"latitude": 37.78648,
+"longitude": -122.42358,
+"incident_category": "Robbery",
+"incident_date": "2026-02-09T00:00:00.000"
+},
+{
+"latitude": 37.78644,
+"longitude": -122.41282,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-03-10T00:00:00.000"
+},
+{
+"latitude": 37.78942,
+"longitude": -122.413,
+"incident_category": "Burglary",
+"incident_date": "2026-04-11T00:00:00.000"
+},
+{
+"latitude": 37.78451,
+"longitude": -122.41267,
+"incident_category": "Assault",
+"incident_date": "2026-05-12T00:00:00.000"
+},
+{
+"latitude": 37.77926,
+"longitude": -122.41088,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-06-13T00:00:00.000"
+},
+{
+"latitude": 37.78561,
+"longitude": -122.41696,
+"incident_category": "Vandalism",
+"incident_date": "2026-07-14T00:00:00.000"
+},
+{
+"latitude": 37.78841,
+"longitude": -122.40817,
+"incident_category": "Robbery",
+"incident_date": "2026-08-15T00:00:00.000"
+},
+{
+"latitude": 37.78077,
+"longitude": -122.41683,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-09-16T00:00:00.000"
+},
+{
+"latitude": 37.78552,
+"longitude": -122.41386,
+"incident_category": "Burglary",
+"incident_date": "2026-10-17T00:00:00.000"
+},
+{
+"latitude": 37.78358,
+"longitude": -122.41791,
+"incident_category": "Assault",
+"incident_date": "2026-11-18T00:00:00.000"
+},
+{
+"latitude": 37.79064,
+"longitude": -122.41087,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-01-19T00:00:00.000"
+},
+{
+"latitude": 37.78136,
+"longitude": -122.41921,
+"incident_category": "Vandalism",
+"incident_date": "2026-02-20T00:00:00.000"
+},
+{
+"latitude": 37.78947,
+"longitude": -122.41104,
+"incident_category": "Robbery",
+"incident_date": "2026-03-21T00:00:00.000"
+},
+{
+"latitude": 37.7898,
+"longitude": -122.41166,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-04-22T00:00:00.000"
+},
+{
+"latitude": 37.78226,
+"longitude": -122.41359,
+"incident_category": "Burglary",
+"incident_date": "2026-05-23T00:00:00.000"
+},
+{
+"latitude": 37.77865,
+"longitude": -122.41712,
+"incident_category": "Assault",
+"incident_date": "2026-06-24T00:00:00.000"
+},
+{
+"latitude": 37.78454,
+"longitude": -122.41267,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-07-25T00:00:00.000"
+},
+{
+"latitude": 37.78266,
+"longitude": -122.41493,
+"incident_category": "Vandalism",
+"incident_date": "2026-08-26T00:00:00.000"
+},
+{
+"latitude": 37.78598,
+"longitude": -122.41318,
+"incident_category": "Robbery",
+"incident_date": "2026-09-27T00:00:00.000"
+},
+{
+"latitude": 37.78649,
+"longitude": -122.41377,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-10-01T00:00:00.000"
+},
+{
+"latitude": 37.78379,
+"longitude": -122.41174,
+"incident_category": "Burglary",
+"incident_date": "2026-11-02T00:00:00.000"
+},
+{
+"latitude": 37.77864,
+"longitude": -122.40849,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-01-01T00:00:00.000"
+},
+{
+"latitude": 37.77675,
+"longitude": -122.4056,
+"incident_category": "Burglary",
+"incident_date": "2026-02-02T00:00:00.000"
+},
+{
+"latitude": 37.77819,
+"longitude": -122.40505,
+"incident_category": "Assault",
+"incident_date": "2026-03-03T00:00:00.000"
+},
+{
+"latitude": 37.7785,
+"longitude": -122.40498,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-04-04T00:00:00.000"
+},
+{
+"latitude": 37.77812,
+"longitude": -122.41,
+"incident_category": "Vandalism",
+"incident_date": "2026-05-05T00:00:00.000"
+},
+{
+"latitude": 37.77968,
+"longitude": -122.40191,
+"incident_category": "Robbery",
+"incident_date": "2026-06-06T00:00:00.000"
+},
+{
+"latitude": 37.77972,
+"longitude": -122.40626,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-07-07T00:00:00.000"
+},
+{
+"latitude": 37.77975,
+"longitude": -122.40898,
+"incident_category": "Burglary",
+"incident_date": "2026-08-08T00:00:00.000"
+},
+{
+"latitude": 37.77319,
+"longitude": -122.40539,
+"incident_category": "Assault",
+"incident_date": "2026-09-09T00:00:00.000"
+},
+{
+"latitude": 37.77589,
+"longitude": -122.40301,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-10-10T00:00:00.000"
+},
+{
+"latitude": 37.77546,
+"longitude": -122.4148,
+"incident_category": "Vandalism",
+"incident_date": "2026-11-11T00:00:00.000"
+},
+{
+"latitude": 37.77559,
+"longitude": -122.40008,
+"incident_category": "Robbery",
+"incident_date": "2026-01-12T00:00:00.000"
+},
+{
+"latitude": 37.77743,
+"longitude": -122.41039,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-02-13T00:00:00.000"
+},
+{
+"latitude": 37.77636,
+"longitude": -122.40378,
+"incident_category": "Burglary",
+"incident_date": "2026-03-14T00:00:00.000"
+},
+{
+"latitude": 37.77989,
+"longitude": -122.40498,
+"incident_category": "Assault",
+"incident_date": "2026-04-15T00:00:00.000"
+},
+{
+"latitude": 37.78265,
+"longitude": -122.40313,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-05-16T00:00:00.000"
+},
+{
+"latitude": 37.77844,
+"longitude": -122.40351,
+"incident_category": "Vandalism",
+"incident_date": "2026-06-17T00:00:00.000"
+},
+{
+"latitude": 37.78313,
+"longitude": -122.4022,
+"incident_category": "Robbery",
+"incident_date": "2026-07-18T00:00:00.000"
+},
+{
+"latitude": 37.78137,
+"longitude": -122.40939,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-08-19T00:00:00.000"
+},
+{
+"latitude": 37.77808,
+"longitude": -122.40305,
+"incident_category": "Burglary",
+"incident_date": "2026-09-20T00:00:00.000"
+},
+{
+"latitude": 37.77767,
+"longitude": -122.40186,
+"incident_category": "Assault",
+"incident_date": "2026-10-21T00:00:00.000"
+},
+{
+"latitude": 37.78017,
+"longitude": -122.40242,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-11-22T00:00:00.000"
+},
+{
+"latitude": 37.77791,
+"longitude": -122.39669,
+"incident_category": "Vandalism",
+"incident_date": "2026-01-23T00:00:00.000"
+},
+{
+"latitude": 37.78197,
+"longitude": -122.40635,
+"incident_category": "Robbery",
+"incident_date": "2026-02-24T00:00:00.000"
+},
+{
+"latitude": 37.77875,
+"longitude": -122.39652,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-03-25T00:00:00.000"
+},
+{
+"latitude": 37.77754,
+"longitude": -122.40254,
+"incident_category": "Burglary",
+"incident_date": "2026-04-26T00:00:00.000"
+},
+{
+"latitude": 37.78125,
+"longitude": -122.40558,
+"incident_category": "Assault",
+"incident_date": "2026-05-27T00:00:00.000"
+},
+{
+"latitude": 37.77523,
+"longitude": -122.40494,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-06-01T00:00:00.000"
+},
+{
+"latitude": 37.77951,
+"longitude": -122.40165,
+"incident_category": "Vandalism",
+"incident_date": "2026-07-02T00:00:00.000"
+},
+{
+"latitude": 37.78069,
+"longitude": -122.40551,
+"incident_category": "Robbery",
+"incident_date": "2026-08-03T00:00:00.000"
+},
+{
+"latitude": 37.78089,
+"longitude": -122.40371,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-09-04T00:00:00.000"
+},
+{
+"latitude": 37.77908,
+"longitude": -122.40541,
+"incident_category": "Burglary",
+"incident_date": "2026-10-05T00:00:00.000"
+},
+{
+"latitude": 37.77782,
+"longitude": -122.4032,
+"incident_category": "Assault",
+"incident_date": "2026-11-06T00:00:00.000"
+},
+{
+"latitude": 37.77555,
+"longitude": -122.4078,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-01-07T00:00:00.000"
+},
+{
+"latitude": 37.77851,
+"longitude": -122.41072,
+"incident_category": "Vandalism",
+"incident_date": "2026-02-08T00:00:00.000"
+},
+{
+"latitude": 37.77728,
+"longitude": -122.41263,
+"incident_category": "Robbery",
+"incident_date": "2026-03-09T00:00:00.000"
+},
+{
+"latitude": 37.77659,
+"longitude": -122.40361,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-04-10T00:00:00.000"
+},
+{
+"latitude": 37.78009,
+"longitude": -122.40579,
+"incident_category": "Burglary",
+"incident_date": "2026-05-11T00:00:00.000"
+},
+{
+"latitude": 37.77785,
+"longitude": -122.41056,
+"incident_category": "Assault",
+"incident_date": "2026-06-12T00:00:00.000"
+},
+{
+"latitude": 37.78362,
+"longitude": -122.40379,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-07-13T00:00:00.000"
+},
+{
+"latitude": 37.78156,
+"longitude": -122.40869,
+"incident_category": "Vandalism",
+"incident_date": "2026-08-14T00:00:00.000"
+},
+{
+"latitude": 37.77798,
+"longitude": -122.41197,
+"incident_category": "Robbery",
+"incident_date": "2026-09-15T00:00:00.000"
+},
+{
+"latitude": 37.78069,
+"longitude": -122.40233,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-10-16T00:00:00.000"
+},
+{
+"latitude": 37.77319,
+"longitude": -122.40578,
+"incident_category": "Burglary",
+"incident_date": "2026-11-17T00:00:00.000"
+},
+{
+"latitude": 37.78026,
+"longitude": -122.41177,
+"incident_category": "Assault",
+"incident_date": "2026-01-18T00:00:00.000"
+},
+{
+"latitude": 37.77339,
+"longitude": -122.40933,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-02-19T00:00:00.000"
+},
+{
+"latitude": 37.77674,
+"longitude": -122.41051,
+"incident_category": "Vandalism",
+"incident_date": "2026-03-20T00:00:00.000"
+},
+{
+"latitude": 37.77859,
+"longitude": -122.40473,
+"incident_category": "Robbery",
+"incident_date": "2026-04-21T00:00:00.000"
+},
+{
+"latitude": 37.78028,
+"longitude": -122.40314,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-05-22T00:00:00.000"
+},
+{
+"latitude": 37.78271,
+"longitude": -122.40152,
+"incident_category": "Burglary",
+"incident_date": "2026-06-23T00:00:00.000"
+},
+{
+"latitude": 37.77483,
+"longitude": -122.40737,
+"incident_category": "Assault",
+"incident_date": "2026-07-24T00:00:00.000"
+},
+{
+"latitude": 37.77553,
+"longitude": -122.40937,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-08-25T00:00:00.000"
+},
+{
+"latitude": 37.77827,
+"longitude": -122.40558,
+"incident_category": "Vandalism",
+"incident_date": "2026-09-26T00:00:00.000"
+},
+{
+"latitude": 37.77987,
+"longitude": -122.41115,
+"incident_category": "Robbery",
+"incident_date": "2026-10-27T00:00:00.000"
+},
+{
+"latitude": 37.77503,
+"longitude": -122.40568,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-11-01T00:00:00.000"
+},
+{
+"latitude": 37.77794,
+"longitude": -122.40669,
+"incident_category": "Burglary",
+"incident_date": "2026-01-02T00:00:00.000"
+},
+{
+"latitude": 37.77832,
+"longitude": -122.40826,
+"incident_category": "Assault",
+"incident_date": "2026-02-03T00:00:00.000"
+},
+{
+"latitude": 37.78046,
+"longitude": -122.40436,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-03-04T00:00:00.000"
+},
+{
+"latitude": 37.77825,
+"longitude": -122.40795,
+"incident_category": "Vandalism",
+"incident_date": "2026-04-05T00:00:00.000"
+},
+{
+"latitude": 37.77801,
+"longitude": -122.41513,
+"incident_category": "Robbery",
+"incident_date": "2026-05-06T00:00:00.000"
+},
+{
+"latitude": 37.77575,
+"longitude": -122.40547,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-06-07T00:00:00.000"
+},
+{
+"latitude": 37.77429,
+"longitude": -122.4049,
+"incident_category": "Burglary",
+"incident_date": "2026-07-08T00:00:00.000"
+},
+{
+"latitude": 37.77891,
+"longitude": -122.41042,
+"incident_category": "Assault",
+"incident_date": "2026-08-09T00:00:00.000"
+},
+{
+"latitude": 37.7778,
+"longitude": -122.4067,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-09-10T00:00:00.000"
+},
+{
+"latitude": 37.77979,
+"longitude": -122.40346,
+"incident_category": "Vandalism",
+"incident_date": "2026-10-11T00:00:00.000"
+},
+{
+"latitude": 37.7784,
+"longitude": -122.40858,
+"incident_category": "Robbery",
+"incident_date": "2026-11-12T00:00:00.000"
+},
+{
+"latitude": 37.7781,
+"longitude": -122.40583,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-01-13T00:00:00.000"
+},
+{
+"latitude": 37.78056,
+"longitude": -122.40457,
+"incident_category": "Burglary",
+"incident_date": "2026-02-14T00:00:00.000"
+},
+{
+"latitude": 37.77648,
+"longitude": -122.41034,
+"incident_category": "Assault",
+"incident_date": "2026-03-15T00:00:00.000"
+},
+{
+"latitude": 37.77746,
+"longitude": -122.40819,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-04-16T00:00:00.000"
+},
+{
+"latitude": 37.77539,
+"longitude": -122.40601,
+"incident_category": "Vandalism",
+"incident_date": "2026-05-17T00:00:00.000"
+},
+{
+"latitude": 37.77713,
+"longitude": -122.40523,
+"incident_category": "Robbery",
+"incident_date": "2026-06-18T00:00:00.000"
+},
+{
+"latitude": 37.77997,
+"longitude": -122.40705,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-07-19T00:00:00.000"
+},
+{
+"latitude": 37.78501,
+"longitude": -122.40673,
+"incident_category": "Burglary",
+"incident_date": "2026-08-20T00:00:00.000"
+},
+{
+"latitude": 37.78158,
+"longitude": -122.40517,
+"incident_category": "Assault",
+"incident_date": "2026-09-21T00:00:00.000"
+},
+{
+"latitude": 37.78163,
+"longitude": -122.41392,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-10-22T00:00:00.000"
+},
+{
+"latitude": 37.7764,
+"longitude": -122.40474,
+"incident_category": "Vandalism",
+"incident_date": "2026-11-23T00:00:00.000"
+},
+{
+"latitude": 37.78019,
+"longitude": -122.39742,
+"incident_category": "Robbery",
+"incident_date": "2026-01-24T00:00:00.000"
+},
+{
+"latitude": 37.7794,
+"longitude": -122.40112,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-02-25T00:00:00.000"
+},
+{
+"latitude": 37.78065,
+"longitude": -122.40228,
+"incident_category": "Burglary",
+"incident_date": "2026-03-26T00:00:00.000"
+},
+{
+"latitude": 37.76133,
+"longitude": -122.41535,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-01-01T00:00:00.000"
+},
+{
+"latitude": 37.76133,
+"longitude": -122.41857,
+"incident_category": "Burglary",
+"incident_date": "2026-02-02T00:00:00.000"
+},
+{
+"latitude": 37.76321,
+"longitude": -122.41836,
+"incident_category": "Assault",
+"incident_date": "2026-03-03T00:00:00.000"
+},
+{
+"latitude": 37.7606,
+"longitude": -122.40738,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-04-04T00:00:00.000"
+},
+{
+"latitude": 37.75927,
+"longitude": -122.41473,
+"incident_category": "Vandalism",
+"incident_date": "2026-05-05T00:00:00.000"
+},
+{
+"latitude": 37.76316,
+"longitude": -122.41471,
+"incident_category": "Robbery",
+"incident_date": "2026-06-06T00:00:00.000"
+},
+{
+"latitude": 37.75764,
+"longitude": -122.4139,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-07-07T00:00:00.000"
+},
+{
+"latitude": 37.76153,
+"longitude": -122.41231,
+"incident_category": "Burglary",
+"incident_date": "2026-08-08T00:00:00.000"
+},
+{
+"latitude": 37.75774,
+"longitude": -122.40867,
+"incident_category": "Assault",
+"incident_date": "2026-09-09T00:00:00.000"
+},
+{
+"latitude": 37.76457,
+"longitude": -122.41474,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-10-10T00:00:00.000"
+},
+{
+"latitude": 37.76065,
+"longitude": -122.4163,
+"incident_category": "Vandalism",
+"incident_date": "2026-11-11T00:00:00.000"
+},
+{
+"latitude": 37.76386,
+"longitude": -122.41727,
+"incident_category": "Robbery",
+"incident_date": "2026-01-12T00:00:00.000"
+},
+{
+"latitude": 37.76179,
+"longitude": -122.41648,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-02-13T00:00:00.000"
+},
+{
+"latitude": 37.75796,
+"longitude": -122.41228,
+"incident_category": "Burglary",
+"incident_date": "2026-03-14T00:00:00.000"
+},
+{
+"latitude": 37.76363,
+"longitude": -122.41484,
+"incident_category": "Assault",
+"incident_date": "2026-04-15T00:00:00.000"
+},
+{
+"latitude": 37.758,
+"longitude": -122.41196,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-05-16T00:00:00.000"
+},
+{
+"latitude": 37.75976,
+"longitude": -122.41371,
+"incident_category": "Vandalism",
+"incident_date": "2026-06-17T00:00:00.000"
+},
+{
+"latitude": 37.76416,
+"longitude": -122.41084,
+"incident_category": "Robbery",
+"incident_date": "2026-07-18T00:00:00.000"
+},
+{
+"latitude": 37.75844,
+"longitude": -122.40681,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-08-19T00:00:00.000"
+},
+{
+"latitude": 37.75991,
+"longitude": -122.41205,
+"incident_category": "Burglary",
+"incident_date": "2026-09-20T00:00:00.000"
+},
+{
+"latitude": 37.75809,
+"longitude": -122.41496,
+"incident_category": "Assault",
+"incident_date": "2026-10-21T00:00:00.000"
+},
+{
+"latitude": 37.755,
+"longitude": -122.40855,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-11-22T00:00:00.000"
+},
+{
+"latitude": 37.76372,
+"longitude": -122.41905,
+"incident_category": "Vandalism",
+"incident_date": "2026-01-23T00:00:00.000"
+},
+{
+"latitude": 37.75569,
+"longitude": -122.42047,
+"incident_category": "Robbery",
+"incident_date": "2026-02-24T00:00:00.000"
+},
+{
+"latitude": 37.76319,
+"longitude": -122.41641,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-03-25T00:00:00.000"
+},
+{
+"latitude": 37.75973,
+"longitude": -122.41589,
+"incident_category": "Burglary",
+"incident_date": "2026-04-26T00:00:00.000"
+},
+{
+"latitude": 37.75956,
+"longitude": -122.41861,
+"incident_category": "Assault",
+"incident_date": "2026-05-27T00:00:00.000"
+},
+{
+"latitude": 37.75997,
+"longitude": -122.41983,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-06-01T00:00:00.000"
+},
+{
+"latitude": 37.7597,
+"longitude": -122.41372,
+"incident_category": "Vandalism",
+"incident_date": "2026-07-02T00:00:00.000"
+},
+{
+"latitude": 37.76121,
+"longitude": -122.41561,
+"incident_category": "Robbery",
+"incident_date": "2026-08-03T00:00:00.000"
+},
+{
+"latitude": 37.75737,
+"longitude": -122.41424,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-09-04T00:00:00.000"
+},
+{
+"latitude": 37.75854,
+"longitude": -122.40932,
+"incident_category": "Burglary",
+"incident_date": "2026-10-05T00:00:00.000"
+},
+{
+"latitude": 37.76205,
+"longitude": -122.4152,
+"incident_category": "Assault",
+"incident_date": "2026-11-06T00:00:00.000"
+},
+{
+"latitude": 37.75858,
+"longitude": -122.41726,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-01-07T00:00:00.000"
+},
+{
+"latitude": 37.75728,
+"longitude": -122.41604,
+"incident_category": "Vandalism",
+"incident_date": "2026-02-08T00:00:00.000"
+},
+{
+"latitude": 37.76073,
+"longitude": -122.413,
+"incident_category": "Robbery",
+"incident_date": "2026-03-09T00:00:00.000"
+},
+{
+"latitude": 37.76149,
+"longitude": -122.40745,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-04-10T00:00:00.000"
+},
+{
+"latitude": 37.75793,
+"longitude": -122.41475,
+"incident_category": "Burglary",
+"incident_date": "2026-05-11T00:00:00.000"
+},
+{
+"latitude": 37.76772,
+"longitude": -122.42133,
+"incident_category": "Assault",
+"incident_date": "2026-06-12T00:00:00.000"
+},
+{
+"latitude": 37.75844,
+"longitude": -122.41421,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-07-13T00:00:00.000"
+},
+{
+"latitude": 37.76033,
+"longitude": -122.41337,
+"incident_category": "Vandalism",
+"incident_date": "2026-08-14T00:00:00.000"
+},
+{
+"latitude": 37.75923,
+"longitude": -122.41352,
+"incident_category": "Robbery",
+"incident_date": "2026-09-15T00:00:00.000"
+},
+{
+"latitude": 37.76005,
+"longitude": -122.4121,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-10-16T00:00:00.000"
+},
+{
+"latitude": 37.7546,
+"longitude": -122.4179,
+"incident_category": "Burglary",
+"incident_date": "2026-11-17T00:00:00.000"
+},
+{
+"latitude": 37.75989,
+"longitude": -122.41841,
+"incident_category": "Assault",
+"incident_date": "2026-01-18T00:00:00.000"
+},
+{
+"latitude": 37.75697,
+"longitude": -122.4126,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-02-19T00:00:00.000"
+},
+{
+"latitude": 37.75808,
+"longitude": -122.41258,
+"incident_category": "Vandalism",
+"incident_date": "2026-03-20T00:00:00.000"
+},
+{
+"latitude": 37.76199,
+"longitude": -122.41373,
+"incident_category": "Robbery",
+"incident_date": "2026-04-21T00:00:00.000"
+},
+{
+"latitude": 37.76132,
+"longitude": -122.41517,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-05-22T00:00:00.000"
+},
+{
+"latitude": 37.75595,
+"longitude": -122.41491,
+"incident_category": "Burglary",
+"incident_date": "2026-06-23T00:00:00.000"
+},
+{
+"latitude": 37.76117,
+"longitude": -122.41665,
+"incident_category": "Assault",
+"incident_date": "2026-07-24T00:00:00.000"
+},
+{
+"latitude": 37.75962,
+"longitude": -122.41218,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-08-25T00:00:00.000"
+},
+{
+"latitude": 37.75744,
+"longitude": -122.41256,
+"incident_category": "Vandalism",
+"incident_date": "2026-09-26T00:00:00.000"
+},
+{
+"latitude": 37.76512,
+"longitude": -122.41674,
+"incident_category": "Robbery",
+"incident_date": "2026-10-27T00:00:00.000"
+},
+{
+"latitude": 37.76031,
+"longitude": -122.41533,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-11-01T00:00:00.000"
+},
+{
+"latitude": 37.76421,
+"longitude": -122.41369,
+"incident_category": "Burglary",
+"incident_date": "2026-01-02T00:00:00.000"
+},
+{
+"latitude": 37.76241,
+"longitude": -122.41722,
+"incident_category": "Assault",
+"incident_date": "2026-02-03T00:00:00.000"
+},
+{
+"latitude": 37.75985,
+"longitude": -122.41483,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-03-04T00:00:00.000"
+},
+{
+"latitude": 37.75493,
+"longitude": -122.40976,
+"incident_category": "Vandalism",
+"incident_date": "2026-04-05T00:00:00.000"
+},
+{
+"latitude": 37.76242,
+"longitude": -122.42092,
+"incident_category": "Robbery",
+"incident_date": "2026-05-06T00:00:00.000"
+},
+{
+"latitude": 37.79668,
+"longitude": -122.40036,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-01-01T00:00:00.000"
+},
+{
+"latitude": 37.79586,
+"longitude": -122.39862,
+"incident_category": "Burglary",
+"incident_date": "2026-02-02T00:00:00.000"
+},
+{
+"latitude": 37.7904,
+"longitude": -122.40064,
+"incident_category": "Assault",
+"incident_date": "2026-03-03T00:00:00.000"
+},
+{
+"latitude": 37.79878,
+"longitude": -122.40191,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-04-04T00:00:00.000"
+},
+{
+"latitude": 37.79174,
+"longitude": -122.40466,
+"incident_category": "Vandalism",
+"incident_date": "2026-05-05T00:00:00.000"
+},
+{
+"latitude": 37.79118,
+"longitude": -122.39873,
+"incident_category": "Robbery",
+"incident_date": "2026-06-06T00:00:00.000"
+},
+{
+"latitude": 37.79934,
+"longitude": -122.3984,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-07-07T00:00:00.000"
+},
+{
+"latitude": 37.79529,
+"longitude": -122.39208,
+"incident_category": "Burglary",
+"incident_date": "2026-08-08T00:00:00.000"
+},
+{
+"latitude": 37.79315,
+"longitude": -122.40226,
+"incident_category": "Assault",
+"incident_date": "2026-09-09T00:00:00.000"
+},
+{
+"latitude": 37.79608,
+"longitude": -122.39798,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-10-10T00:00:00.000"
+},
+{
+"latitude": 37.79176,
+"longitude": -122.40399,
+"incident_category": "Vandalism",
+"incident_date": "2026-11-11T00:00:00.000"
+},
+{
+"latitude": 37.79541,
+"longitude": -122.39903,
+"incident_category": "Robbery",
+"incident_date": "2026-01-12T00:00:00.000"
+},
+{
+"latitude": 37.79094,
+"longitude": -122.40061,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-02-13T00:00:00.000"
+},
+{
+"latitude": 37.79308,
+"longitude": -122.39829,
+"incident_category": "Burglary",
+"incident_date": "2026-03-14T00:00:00.000"
+},
+{
+"latitude": 37.79427,
+"longitude": -122.4002,
+"incident_category": "Assault",
+"incident_date": "2026-04-15T00:00:00.000"
+},
+{
+"latitude": 37.79361,
+"longitude": -122.39621,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-05-16T00:00:00.000"
+},
+{
+"latitude": 37.79849,
+"longitude": -122.40118,
+"incident_category": "Vandalism",
+"incident_date": "2026-06-17T00:00:00.000"
+},
+{
+"latitude": 37.79697,
+"longitude": -122.40255,
+"incident_category": "Robbery",
+"incident_date": "2026-07-18T00:00:00.000"
+},
+{
+"latitude": 37.7948,
+"longitude": -122.39728,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-08-19T00:00:00.000"
+},
+{
+"latitude": 37.79884,
+"longitude": -122.40124,
+"incident_category": "Burglary",
+"incident_date": "2026-09-20T00:00:00.000"
+},
+{
+"latitude": 37.79439,
+"longitude": -122.39921,
+"incident_category": "Assault",
+"incident_date": "2026-10-21T00:00:00.000"
+},
+{
+"latitude": 37.79041,
+"longitude": -122.39984,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-11-22T00:00:00.000"
+},
+{
+"latitude": 37.79271,
+"longitude": -122.3986,
+"incident_category": "Vandalism",
+"incident_date": "2026-01-23T00:00:00.000"
+},
+{
+"latitude": 37.79144,
+"longitude": -122.40682,
+"incident_category": "Robbery",
+"incident_date": "2026-02-24T00:00:00.000"
+},
+{
+"latitude": 37.79471,
+"longitude": -122.39899,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-03-25T00:00:00.000"
+},
+{
+"latitude": 37.79306,
+"longitude": -122.39679,
+"incident_category": "Burglary",
+"incident_date": "2026-04-26T00:00:00.000"
+},
+{
+"latitude": 37.79384,
+"longitude": -122.40202,
+"incident_category": "Assault",
+"incident_date": "2026-05-27T00:00:00.000"
+},
+{
+"latitude": 37.79594,
+"longitude": -122.40539,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-06-01T00:00:00.000"
+},
+{
+"latitude": 37.7927,
+"longitude": -122.39997,
+"incident_category": "Vandalism",
+"incident_date": "2026-07-02T00:00:00.000"
+},
+{
+"latitude": 37.79698,
+"longitude": -122.40047,
+"incident_category": "Robbery",
+"incident_date": "2026-08-03T00:00:00.000"
+},
+{
+"latitude": 37.79546,
+"longitude": -122.40219,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-09-04T00:00:00.000"
+},
+{
+"latitude": 37.79544,
+"longitude": -122.39408,
+"incident_category": "Burglary",
+"incident_date": "2026-10-05T00:00:00.000"
+},
+{
+"latitude": 37.79268,
+"longitude": -122.39162,
+"incident_category": "Assault",
+"incident_date": "2026-11-06T00:00:00.000"
+},
+{
+"latitude": 37.7928,
+"longitude": -122.39984,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-01-07T00:00:00.000"
+},
+{
+"latitude": 37.79509,
+"longitude": -122.39631,
+"incident_category": "Vandalism",
+"incident_date": "2026-02-08T00:00:00.000"
+},
+{
+"latitude": 37.79114,
+"longitude": -122.40725,
+"incident_category": "Robbery",
+"incident_date": "2026-03-09T00:00:00.000"
+},
+{
+"latitude": 37.7963,
+"longitude": -122.39712,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-04-10T00:00:00.000"
+},
+{
+"latitude": 37.79635,
+"longitude": -122.39069,
+"incident_category": "Burglary",
+"incident_date": "2026-05-11T00:00:00.000"
+},
+{
+"latitude": 37.79517,
+"longitude": -122.39901,
+"incident_category": "Assault",
+"incident_date": "2026-06-12T00:00:00.000"
+},
+{
+"latitude": 37.7972,
+"longitude": -122.39861,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-07-13T00:00:00.000"
+},
+{
+"latitude": 37.79926,
+"longitude": -122.40423,
+"incident_category": "Vandalism",
+"incident_date": "2026-08-14T00:00:00.000"
+},
+{
+"latitude": 37.79355,
+"longitude": -122.41196,
+"incident_category": "Robbery",
+"incident_date": "2026-09-15T00:00:00.000"
+},
+{
+"latitude": 37.79687,
+"longitude": -122.4012,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-10-16T00:00:00.000"
+},
+{
+"latitude": 37.79719,
+"longitude": -122.39236,
+"incident_category": "Burglary",
+"incident_date": "2026-11-17T00:00:00.000"
+},
+{
+"latitude": 37.79458,
+"longitude": -122.40079,
+"incident_category": "Assault",
+"incident_date": "2026-01-18T00:00:00.000"
+},
+{
+"latitude": 37.7927,
+"longitude": -122.41073,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-01-01T00:00:00.000"
+},
+{
+"latitude": 37.79233,
+"longitude": -122.40556,
+"incident_category": "Burglary",
+"incident_date": "2026-02-02T00:00:00.000"
+},
+{
+"latitude": 37.7942,
+"longitude": -122.40757,
+"incident_category": "Assault",
+"incident_date": "2026-03-03T00:00:00.000"
+},
+{
+"latitude": 37.79361,
+"longitude": -122.4046,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-04-04T00:00:00.000"
+},
+{
+"latitude": 37.79548,
+"longitude": -122.4083,
+"incident_category": "Vandalism",
+"incident_date": "2026-05-05T00:00:00.000"
+},
+{
+"latitude": 37.79596,
+"longitude": -122.40833,
+"incident_category": "Robbery",
+"incident_date": "2026-06-06T00:00:00.000"
+},
+{
+"latitude": 37.79087,
+"longitude": -122.40271,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-07-07T00:00:00.000"
+},
+{
+"latitude": 37.7954,
+"longitude": -122.41115,
+"incident_category": "Burglary",
+"incident_date": "2026-08-08T00:00:00.000"
+},
+{
+"latitude": 37.79712,
+"longitude": -122.40659,
+"incident_category": "Assault",
+"incident_date": "2026-09-09T00:00:00.000"
+},
+{
+"latitude": 37.78972,
+"longitude": -122.40217,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-10-10T00:00:00.000"
+},
+{
+"latitude": 37.79503,
+"longitude": -122.40468,
+"incident_category": "Vandalism",
+"incident_date": "2026-11-11T00:00:00.000"
+},
+{
+"latitude": 37.79465,
+"longitude": -122.40832,
+"incident_category": "Robbery",
+"incident_date": "2026-01-12T00:00:00.000"
+},
+{
+"latitude": 37.78977,
+"longitude": -122.4044,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-02-13T00:00:00.000"
+},
+{
+"latitude": 37.79418,
+"longitude": -122.4088,
+"incident_category": "Burglary",
+"incident_date": "2026-03-14T00:00:00.000"
+},
+{
+"latitude": 37.79508,
+"longitude": -122.40753,
+"incident_category": "Assault",
+"incident_date": "2026-04-15T00:00:00.000"
+},
+{
+"latitude": 37.79599,
+"longitude": -122.4091,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-05-16T00:00:00.000"
+},
+{
+"latitude": 37.794,
+"longitude": -122.41529,
+"incident_category": "Vandalism",
+"incident_date": "2026-06-17T00:00:00.000"
+},
+{
+"latitude": 37.79291,
+"longitude": -122.40543,
+"incident_category": "Robbery",
+"incident_date": "2026-07-18T00:00:00.000"
+},
+{
+"latitude": 37.79784,
+"longitude": -122.40907,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-08-19T00:00:00.000"
+},
+{
+"latitude": 37.79376,
+"longitude": -122.40226,
+"incident_category": "Burglary",
+"incident_date": "2026-09-20T00:00:00.000"
+},
+{
+"latitude": 37.79319,
+"longitude": -122.40523,
+"incident_category": "Assault",
+"incident_date": "2026-10-21T00:00:00.000"
+},
+{
+"latitude": 37.7988,
+"longitude": -122.40766,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-11-22T00:00:00.000"
+},
+{
+"latitude": 37.79754,
+"longitude": -122.41029,
+"incident_category": "Vandalism",
+"incident_date": "2026-01-23T00:00:00.000"
+},
+{
+"latitude": 37.79468,
+"longitude": -122.40807,
+"incident_category": "Robbery",
+"incident_date": "2026-02-24T00:00:00.000"
+},
+{
+"latitude": 37.79442,
+"longitude": -122.40385,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-03-25T00:00:00.000"
+},
+{
+"latitude": 37.80079,
+"longitude": -122.41013,
+"incident_category": "Burglary",
+"incident_date": "2026-04-26T00:00:00.000"
+},
+{
+"latitude": 37.79249,
+"longitude": -122.40606,
+"incident_category": "Assault",
+"incident_date": "2026-05-27T00:00:00.000"
+},
+{
+"latitude": 37.79115,
+"longitude": -122.40606,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-06-01T00:00:00.000"
+},
+{
+"latitude": 37.7957,
+"longitude": -122.40877,
+"incident_category": "Vandalism",
+"incident_date": "2026-07-02T00:00:00.000"
+},
+{
+"latitude": 37.79559,
+"longitude": -122.41322,
+"incident_category": "Robbery",
+"incident_date": "2026-08-03T00:00:00.000"
+},
+{
+"latitude": 37.79623,
+"longitude": -122.41321,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-09-04T00:00:00.000"
+},
+{
+"latitude": 37.79215,
+"longitude": -122.40975,
+"incident_category": "Burglary",
+"incident_date": "2026-10-05T00:00:00.000"
+},
+{
+"latitude": 37.79298,
+"longitude": -122.40479,
+"incident_category": "Assault",
+"incident_date": "2026-11-06T00:00:00.000"
+},
+{
+"latitude": 37.79433,
+"longitude": -122.40919,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-01-07T00:00:00.000"
+},
+{
+"latitude": 37.79562,
+"longitude": -122.40227,
+"incident_category": "Vandalism",
+"incident_date": "2026-02-08T00:00:00.000"
+},
+{
+"latitude": 37.80612,
+"longitude": -122.40902,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-01-01T00:00:00.000"
+},
+{
+"latitude": 37.80957,
+"longitude": -122.40936,
+"incident_category": "Burglary",
+"incident_date": "2026-02-02T00:00:00.000"
+},
+{
+"latitude": 37.80251,
+"longitude": -122.40158,
+"incident_category": "Assault",
+"incident_date": "2026-03-03T00:00:00.000"
+},
+{
+"latitude": 37.81228,
+"longitude": -122.41725,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-04-04T00:00:00.000"
+},
+{
+"latitude": 37.80599,
+"longitude": -122.40884,
+"incident_category": "Vandalism",
+"incident_date": "2026-05-05T00:00:00.000"
+},
+{
+"latitude": 37.8088,
+"longitude": -122.40796,
+"incident_category": "Robbery",
+"incident_date": "2026-06-06T00:00:00.000"
+},
+{
+"latitude": 37.80534,
+"longitude": -122.41399,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-07-07T00:00:00.000"
+},
+{
+"latitude": 37.80639,
+"longitude": -122.40668,
+"incident_category": "Burglary",
+"incident_date": "2026-08-08T00:00:00.000"
+},
+{
+"latitude": 37.80305,
+"longitude": -122.4139,
+"incident_category": "Assault",
+"incident_date": "2026-09-09T00:00:00.000"
+},
+{
+"latitude": 37.80603,
+"longitude": -122.41708,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-10-10T00:00:00.000"
+},
+{
+"latitude": 37.80537,
+"longitude": -122.41183,
+"incident_category": "Vandalism",
+"incident_date": "2026-11-11T00:00:00.000"
+},
+{
+"latitude": 37.80736,
+"longitude": -122.41276,
+"incident_category": "Robbery",
+"incident_date": "2026-01-12T00:00:00.000"
+},
+{
+"latitude": 37.80363,
+"longitude": -122.41168,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-02-13T00:00:00.000"
+},
+{
+"latitude": 37.80596,
+"longitude": -122.41263,
+"incident_category": "Burglary",
+"incident_date": "2026-03-14T00:00:00.000"
+},
+{
+"latitude": 37.80613,
+"longitude": -122.40767,
+"incident_category": "Assault",
+"incident_date": "2026-04-15T00:00:00.000"
+},
+{
+"latitude": 37.80942,
+"longitude": -122.40433,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-05-16T00:00:00.000"
+},
+{
+"latitude": 37.80391,
+"longitude": -122.41177,
+"incident_category": "Vandalism",
+"incident_date": "2026-06-17T00:00:00.000"
+},
+{
+"latitude": 37.79915,
+"longitude": -122.40365,
+"incident_category": "Robbery",
+"incident_date": "2026-07-18T00:00:00.000"
+},
+{
+"latitude": 37.80407,
+"longitude": -122.41042,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-08-19T00:00:00.000"
+},
+{
+"latitude": 37.80756,
+"longitude": -122.41505,
+"incident_category": "Burglary",
+"incident_date": "2026-09-20T00:00:00.000"
+},
+{
+"latitude": 37.8074,
+"longitude": -122.41039,
+"incident_category": "Assault",
+"incident_date": "2026-10-21T00:00:00.000"
+},
+{
+"latitude": 37.80099,
+"longitude": -122.40928,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-11-22T00:00:00.000"
+},
+{
+"latitude": 37.80944,
+"longitude": -122.41684,
+"incident_category": "Vandalism",
+"incident_date": "2026-01-23T00:00:00.000"
+},
+{
+"latitude": 37.80836,
+"longitude": -122.40957,
+"incident_category": "Robbery",
+"incident_date": "2026-02-24T00:00:00.000"
+},
+{
+"latitude": 37.80743,
+"longitude": -122.40875,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-03-25T00:00:00.000"
+},
+{
+"latitude": 37.80975,
+"longitude": -122.41108,
+"incident_category": "Burglary",
+"incident_date": "2026-04-26T00:00:00.000"
+},
+{
+"latitude": 37.80855,
+"longitude": -122.41173,
+"incident_category": "Assault",
+"incident_date": "2026-05-27T00:00:00.000"
+},
+{
+"latitude": 37.80814,
+"longitude": -122.41315,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-06-01T00:00:00.000"
+},
+{
+"latitude": 37.8058,
+"longitude": -122.40424,
+"incident_category": "Vandalism",
+"incident_date": "2026-07-02T00:00:00.000"
+},
+{
+"latitude": 37.80735,
+"longitude": -122.41085,
+"incident_category": "Robbery",
+"incident_date": "2026-08-03T00:00:00.000"
+},
+{
+"latitude": 37.77269,
+"longitude": -122.42727,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-01-01T00:00:00.000"
+},
+{
+"latitude": 37.77644,
+"longitude": -122.42121,
+"incident_category": "Burglary",
+"incident_date": "2026-02-02T00:00:00.000"
+},
+{
+"latitude": 37.77709,
+"longitude": -122.42267,
+"incident_category": "Assault",
+"incident_date": "2026-03-03T00:00:00.000"
+},
+{
+"latitude": 37.77578,
+"longitude": -122.41977,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-04-04T00:00:00.000"
+},
+{
+"latitude": 37.77481,
+"longitude": -122.42642,
+"incident_category": "Vandalism",
+"incident_date": "2026-05-05T00:00:00.000"
+},
+{
+"latitude": 37.77839,
+"longitude": -122.42428,
+"incident_category": "Robbery",
+"incident_date": "2026-06-06T00:00:00.000"
+},
+{
+"latitude": 37.77512,
+"longitude": -122.42652,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-07-07T00:00:00.000"
+},
+{
+"latitude": 37.77518,
+"longitude": -122.42232,
+"incident_category": "Burglary",
+"incident_date": "2026-08-08T00:00:00.000"
+},
+{
+"latitude": 37.77689,
+"longitude": -122.42873,
+"incident_category": "Assault",
+"incident_date": "2026-09-09T00:00:00.000"
+},
+{
+"latitude": 37.77709,
+"longitude": -122.42387,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-10-10T00:00:00.000"
+},
+{
+"latitude": 37.7731,
+"longitude": -122.4218,
+"incident_category": "Vandalism",
+"incident_date": "2026-11-11T00:00:00.000"
+},
+{
+"latitude": 37.77511,
+"longitude": -122.42567,
+"incident_category": "Robbery",
+"incident_date": "2026-01-12T00:00:00.000"
+},
+{
+"latitude": 37.77813,
+"longitude": -122.41988,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-02-13T00:00:00.000"
+},
+{
+"latitude": 37.77397,
+"longitude": -122.42297,
+"incident_category": "Burglary",
+"incident_date": "2026-03-14T00:00:00.000"
+},
+{
+"latitude": 37.77345,
+"longitude": -122.4164,
+"incident_category": "Assault",
+"incident_date": "2026-04-15T00:00:00.000"
+},
+{
+"latitude": 37.77452,
+"longitude": -122.42032,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-05-16T00:00:00.000"
+},
+{
+"latitude": 37.77409,
+"longitude": -122.42166,
+"incident_category": "Vandalism",
+"incident_date": "2026-06-17T00:00:00.000"
+},
+{
+"latitude": 37.78211,
+"longitude": -122.43339,
+"incident_category": "Robbery",
+"incident_date": "2026-07-18T00:00:00.000"
+},
+{
+"latitude": 37.77468,
+"longitude": -122.42275,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-08-19T00:00:00.000"
+},
+{
+"latitude": 37.77564,
+"longitude": -122.42684,
+"incident_category": "Burglary",
+"incident_date": "2026-09-20T00:00:00.000"
+},
+{
+"latitude": 37.78193,
+"longitude": -122.42422,
+"incident_category": "Assault",
+"incident_date": "2026-10-21T00:00:00.000"
+},
+{
+"latitude": 37.7713,
+"longitude": -122.42151,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-11-22T00:00:00.000"
+},
+{
+"latitude": 37.77108,
+"longitude": -122.42047,
+"incident_category": "Vandalism",
+"incident_date": "2026-01-23T00:00:00.000"
+},
+{
+"latitude": 37.77428,
+"longitude": -122.42399,
+"incident_category": "Robbery",
+"incident_date": "2026-02-24T00:00:00.000"
+},
+{
+"latitude": 37.77943,
+"longitude": -122.42409,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-03-25T00:00:00.000"
+},
+{
+"latitude": 37.772,
+"longitude": -122.43044,
+"incident_category": "Burglary",
+"incident_date": "2026-04-26T00:00:00.000"
+},
+{
+"latitude": 37.77921,
+"longitude": -122.42191,
+"incident_category": "Assault",
+"incident_date": "2026-05-27T00:00:00.000"
+},
+{
+"latitude": 37.77362,
+"longitude": -122.42149,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-06-01T00:00:00.000"
+},
+{
+"latitude": 37.77729,
+"longitude": -122.42223,
+"incident_category": "Vandalism",
+"incident_date": "2026-07-02T00:00:00.000"
+},
+{
+"latitude": 37.76958,
+"longitude": -122.42556,
+"incident_category": "Robbery",
+"incident_date": "2026-08-03T00:00:00.000"
+},
+{
+"latitude": 37.78352,
+"longitude": -122.43043,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-01-01T00:00:00.000"
+},
+{
+"latitude": 37.78347,
+"longitude": -122.4416,
+"incident_category": "Burglary",
+"incident_date": "2026-02-02T00:00:00.000"
+},
+{
+"latitude": 37.78147,
+"longitude": -122.43128,
+"incident_category": "Assault",
+"incident_date": "2026-03-03T00:00:00.000"
+},
+{
+"latitude": 37.78815,
+"longitude": -122.43634,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-04-04T00:00:00.000"
+},
+{
+"latitude": 37.78008,
+"longitude": -122.43287,
+"incident_category": "Vandalism",
+"incident_date": "2026-05-05T00:00:00.000"
+},
+{
+"latitude": 37.78348,
+"longitude": -122.43455,
+"incident_category": "Robbery",
+"incident_date": "2026-06-06T00:00:00.000"
+},
+{
+"latitude": 37.78421,
+"longitude": -122.43576,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-07-07T00:00:00.000"
+},
+{
+"latitude": 37.78175,
+"longitude": -122.43485,
+"incident_category": "Burglary",
+"incident_date": "2026-08-08T00:00:00.000"
+},
+{
+"latitude": 37.78144,
+"longitude": -122.43542,
+"incident_category": "Assault",
+"incident_date": "2026-09-09T00:00:00.000"
+},
+{
+"latitude": 37.77653,
+"longitude": -122.42917,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-10-10T00:00:00.000"
+},
+{
+"latitude": 37.78185,
+"longitude": -122.43496,
+"incident_category": "Vandalism",
+"incident_date": "2026-11-11T00:00:00.000"
+},
+{
+"latitude": 37.78156,
+"longitude": -122.42953,
+"incident_category": "Robbery",
+"incident_date": "2026-01-12T00:00:00.000"
+},
+{
+"latitude": 37.77826,
+"longitude": -122.43339,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-02-13T00:00:00.000"
+},
+{
+"latitude": 37.78251,
+"longitude": -122.43116,
+"incident_category": "Burglary",
+"incident_date": "2026-03-14T00:00:00.000"
+},
+{
+"latitude": 37.78006,
+"longitude": -122.44037,
+"incident_category": "Assault",
+"incident_date": "2026-04-15T00:00:00.000"
+},
+{
+"latitude": 37.78448,
+"longitude": -122.43185,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-05-16T00:00:00.000"
+},
+{
+"latitude": 37.78104,
+"longitude": -122.43397,
+"incident_category": "Vandalism",
+"incident_date": "2026-06-17T00:00:00.000"
+},
+{
+"latitude": 37.78174,
+"longitude": -122.43449,
+"incident_category": "Robbery",
+"incident_date": "2026-07-18T00:00:00.000"
+},
+{
+"latitude": 37.77813,
+"longitude": -122.43559,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-08-19T00:00:00.000"
+},
+{
+"latitude": 37.77933,
+"longitude": -122.43514,
+"incident_category": "Burglary",
+"incident_date": "2026-09-20T00:00:00.000"
+},
+{
+"latitude": 37.77776,
+"longitude": -122.43077,
+"incident_category": "Assault",
+"incident_date": "2026-10-21T00:00:00.000"
+},
+{
+"latitude": 37.77733,
+"longitude": -122.43069,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-11-22T00:00:00.000"
+},
+{
+"latitude": 37.77816,
+"longitude": -122.43177,
+"incident_category": "Vandalism",
+"incident_date": "2026-01-23T00:00:00.000"
+},
+{
+"latitude": 37.78485,
+"longitude": -122.43229,
+"incident_category": "Robbery",
+"incident_date": "2026-02-24T00:00:00.000"
+},
+{
+"latitude": 37.77895,
+"longitude": -122.43283,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-03-25T00:00:00.000"
+},
+{
+"latitude": 37.78141,
+"longitude": -122.43907,
+"incident_category": "Burglary",
+"incident_date": "2026-04-26T00:00:00.000"
+},
+{
+"latitude": 37.7793,
+"longitude": -122.43243,
+"incident_category": "Assault",
+"incident_date": "2026-05-27T00:00:00.000"
+},
+{
+"latitude": 37.77969,
+"longitude": -122.43272,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-06-01T00:00:00.000"
+},
+{
+"latitude": 37.73206,
+"longitude": -122.38732,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-01-01T00:00:00.000"
+},
+{
+"latitude": 37.73254,
+"longitude": -122.38794,
+"incident_category": "Burglary",
+"incident_date": "2026-02-02T00:00:00.000"
+},
+{
+"latitude": 37.72919,
+"longitude": -122.39006,
+"incident_category": "Assault",
+"incident_date": "2026-03-03T00:00:00.000"
+},
+{
+"latitude": 37.72924,
+"longitude": -122.3911,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-04-04T00:00:00.000"
+},
+{
+"latitude": 37.7295,
+"longitude": -122.39604,
+"incident_category": "Vandalism",
+"incident_date": "2026-05-05T00:00:00.000"
+},
+{
+"latitude": 37.72907,
+"longitude": -122.39008,
+"incident_category": "Robbery",
+"incident_date": "2026-06-06T00:00:00.000"
+},
+{
+"latitude": 37.72727,
+"longitude": -122.39008,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-07-07T00:00:00.000"
+},
+{
+"latitude": 37.73144,
+"longitude": -122.39058,
+"incident_category": "Burglary",
+"incident_date": "2026-08-08T00:00:00.000"
+},
+{
+"latitude": 37.73581,
+"longitude": -122.39912,
+"incident_category": "Assault",
+"incident_date": "2026-09-09T00:00:00.000"
+},
+{
+"latitude": 37.72942,
+"longitude": -122.39639,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-10-10T00:00:00.000"
+},
+{
+"latitude": 37.73274,
+"longitude": -122.38071,
+"incident_category": "Vandalism",
+"incident_date": "2026-11-11T00:00:00.000"
+},
+{
+"latitude": 37.72299,
+"longitude": -122.38955,
+"incident_category": "Robbery",
+"incident_date": "2026-01-12T00:00:00.000"
+},
+{
+"latitude": 37.73145,
+"longitude": -122.39106,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-02-13T00:00:00.000"
+},
+{
+"latitude": 37.73154,
+"longitude": -122.39785,
+"incident_category": "Burglary",
+"incident_date": "2026-03-14T00:00:00.000"
+},
+{
+"latitude": 37.73239,
+"longitude": -122.3887,
+"incident_category": "Assault",
+"incident_date": "2026-04-15T00:00:00.000"
+},
+{
+"latitude": 37.73006,
+"longitude": -122.39206,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-05-16T00:00:00.000"
+},
+{
+"latitude": 37.73179,
+"longitude": -122.3917,
+"incident_category": "Vandalism",
+"incident_date": "2026-06-17T00:00:00.000"
+},
+{
+"latitude": 37.73062,
+"longitude": -122.39179,
+"incident_category": "Robbery",
+"incident_date": "2026-07-18T00:00:00.000"
+},
+{
+"latitude": 37.72371,
+"longitude": -122.39011,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-08-19T00:00:00.000"
+},
+{
+"latitude": 37.73057,
+"longitude": -122.38736,
+"incident_category": "Burglary",
+"incident_date": "2026-09-20T00:00:00.000"
+},
+{
+"latitude": 37.72755,
+"longitude": -122.39012,
+"incident_category": "Assault",
+"incident_date": "2026-10-21T00:00:00.000"
+},
+{
+"latitude": 37.73173,
+"longitude": -122.38949,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-11-22T00:00:00.000"
+},
+{
+"latitude": 37.73348,
+"longitude": -122.38303,
+"incident_category": "Vandalism",
+"incident_date": "2026-01-23T00:00:00.000"
+},
+{
+"latitude": 37.72746,
+"longitude": -122.39672,
+"incident_category": "Robbery",
+"incident_date": "2026-02-24T00:00:00.000"
+},
+{
+"latitude": 37.7324,
+"longitude": -122.38465,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-03-25T00:00:00.000"
+},
+{
+"latitude": 37.73258,
+"longitude": -122.38715,
+"incident_category": "Burglary",
+"incident_date": "2026-04-26T00:00:00.000"
+},
+{
+"latitude": 37.72827,
+"longitude": -122.3925,
+"incident_category": "Assault",
+"incident_date": "2026-05-27T00:00:00.000"
+},
+{
+"latitude": 37.73249,
+"longitude": -122.39319,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-06-01T00:00:00.000"
+},
+{
+"latitude": 37.72492,
+"longitude": -122.39349,
+"incident_category": "Vandalism",
+"incident_date": "2026-07-02T00:00:00.000"
+},
+{
+"latitude": 37.73698,
+"longitude": -122.38327,
+"incident_category": "Robbery",
+"incident_date": "2026-08-03T00:00:00.000"
+},
+{
+"latitude": 37.76998,
+"longitude": -122.43355,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-01-01T00:00:00.000"
+},
+{
+"latitude": 37.77255,
+"longitude": -122.43362,
+"incident_category": "Burglary",
+"incident_date": "2026-02-02T00:00:00.000"
+},
+{
+"latitude": 37.77557,
+"longitude": -122.43127,
+"incident_category": "Assault",
+"incident_date": "2026-03-03T00:00:00.000"
+},
+{
+"latitude": 37.76886,
+"longitude": -122.42642,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-04-04T00:00:00.000"
+},
+{
+"latitude": 37.77027,
+"longitude": -122.43023,
+"incident_category": "Vandalism",
+"incident_date": "2026-05-05T00:00:00.000"
+},
+{
+"latitude": 37.77186,
+"longitude": -122.4321,
+"incident_category": "Robbery",
+"incident_date": "2026-06-06T00:00:00.000"
+},
+{
+"latitude": 37.77281,
+"longitude": -122.43342,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-07-07T00:00:00.000"
+},
+{
+"latitude": 37.76674,
+"longitude": -122.43873,
+"incident_category": "Burglary",
+"incident_date": "2026-08-08T00:00:00.000"
+},
+{
+"latitude": 37.76835,
+"longitude": -122.43365,
+"incident_category": "Assault",
+"incident_date": "2026-09-09T00:00:00.000"
+},
+{
+"latitude": 37.77184,
+"longitude": -122.43081,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-10-10T00:00:00.000"
+},
+{
+"latitude": 37.77346,
+"longitude": -122.43058,
+"incident_category": "Vandalism",
+"incident_date": "2026-11-11T00:00:00.000"
+},
+{
+"latitude": 37.76968,
+"longitude": -122.43348,
+"incident_category": "Robbery",
+"incident_date": "2026-01-12T00:00:00.000"
+},
+{
+"latitude": 37.76597,
+"longitude": -122.43159,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-02-13T00:00:00.000"
+},
+{
+"latitude": 37.77326,
+"longitude": -122.42915,
+"incident_category": "Burglary",
+"incident_date": "2026-03-14T00:00:00.000"
+},
+{
+"latitude": 37.77156,
+"longitude": -122.43161,
+"incident_category": "Assault",
+"incident_date": "2026-04-15T00:00:00.000"
+},
+{
+"latitude": 37.77452,
+"longitude": -122.43095,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-05-16T00:00:00.000"
+},
+{
+"latitude": 37.77397,
+"longitude": -122.42896,
+"incident_category": "Vandalism",
+"incident_date": "2026-06-17T00:00:00.000"
+},
+{
+"latitude": 37.7725,
+"longitude": -122.42643,
+"incident_category": "Robbery",
+"incident_date": "2026-07-18T00:00:00.000"
+},
+{
+"latitude": 37.7703,
+"longitude": -122.43226,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-08-19T00:00:00.000"
+},
+{
+"latitude": 37.76964,
+"longitude": -122.43379,
+"incident_category": "Burglary",
+"incident_date": "2026-09-20T00:00:00.000"
+},
+{
+"latitude": 37.77626,
+"longitude": -122.42484,
+"incident_category": "Assault",
+"incident_date": "2026-10-21T00:00:00.000"
+},
+{
+"latitude": 37.77196,
+"longitude": -122.42901,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-11-22T00:00:00.000"
+},
+{
+"latitude": 37.77249,
+"longitude": -122.44527,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-01-01T00:00:00.000"
+},
+{
+"latitude": 37.77257,
+"longitude": -122.45252,
+"incident_category": "Burglary",
+"incident_date": "2026-02-02T00:00:00.000"
+},
+{
+"latitude": 37.76741,
+"longitude": -122.44652,
+"incident_category": "Assault",
+"incident_date": "2026-03-03T00:00:00.000"
+},
+{
+"latitude": 37.77322,
+"longitude": -122.44774,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-04-04T00:00:00.000"
+},
+{
+"latitude": 37.7668,
+"longitude": -122.44934,
+"incident_category": "Vandalism",
+"incident_date": "2026-05-05T00:00:00.000"
+},
+{
+"latitude": 37.76735,
+"longitude": -122.4511,
+"incident_category": "Robbery",
+"incident_date": "2026-06-06T00:00:00.000"
+},
+{
+"latitude": 37.7734,
+"longitude": -122.45029,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-07-07T00:00:00.000"
+},
+{
+"latitude": 37.76926,
+"longitude": -122.44053,
+"incident_category": "Burglary",
+"incident_date": "2026-08-08T00:00:00.000"
+},
+{
+"latitude": 37.77252,
+"longitude": -122.44692,
+"incident_category": "Assault",
+"incident_date": "2026-09-09T00:00:00.000"
+},
+{
+"latitude": 37.76749,
+"longitude": -122.44666,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-10-10T00:00:00.000"
+},
+{
+"latitude": 37.77374,
+"longitude": -122.44592,
+"incident_category": "Vandalism",
+"incident_date": "2026-11-11T00:00:00.000"
+},
+{
+"latitude": 37.77273,
+"longitude": -122.44776,
+"incident_category": "Robbery",
+"incident_date": "2026-01-12T00:00:00.000"
+},
+{
+"latitude": 37.77065,
+"longitude": -122.4488,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-02-13T00:00:00.000"
+},
+{
+"latitude": 37.7704,
+"longitude": -122.44355,
+"incident_category": "Burglary",
+"incident_date": "2026-03-14T00:00:00.000"
+},
+{
+"latitude": 37.76519,
+"longitude": -122.44832,
+"incident_category": "Assault",
+"incident_date": "2026-04-15T00:00:00.000"
+},
+{
+"latitude": 37.76987,
+"longitude": -122.4501,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-05-16T00:00:00.000"
+},
+{
+"latitude": 37.76834,
+"longitude": -122.44535,
+"incident_category": "Vandalism",
+"incident_date": "2026-06-17T00:00:00.000"
+},
+{
+"latitude": 37.7748,
+"longitude": -122.4459,
+"incident_category": "Robbery",
+"incident_date": "2026-07-18T00:00:00.000"
+},
+{
+"latitude": 37.77011,
+"longitude": -122.45353,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-08-19T00:00:00.000"
+},
+{
+"latitude": 37.7746,
+"longitude": -122.44783,
+"incident_category": "Burglary",
+"incident_date": "2026-09-20T00:00:00.000"
+},
+{
+"latitude": 37.76911,
+"longitude": -122.45201,
+"incident_category": "Assault",
+"incident_date": "2026-10-21T00:00:00.000"
+},
+{
+"latitude": 37.76904,
+"longitude": -122.45194,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-11-22T00:00:00.000"
+},
+{
+"latitude": 37.7611,
+"longitude": -122.43337,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-01-01T00:00:00.000"
+},
+{
+"latitude": 37.76099,
+"longitude": -122.43402,
+"incident_category": "Burglary",
+"incident_date": "2026-02-02T00:00:00.000"
+},
+{
+"latitude": 37.75851,
+"longitude": -122.43,
+"incident_category": "Assault",
+"incident_date": "2026-03-03T00:00:00.000"
+},
+{
+"latitude": 37.75907,
+"longitude": -122.44136,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-04-04T00:00:00.000"
+},
+{
+"latitude": 37.76037,
+"longitude": -122.43767,
+"incident_category": "Vandalism",
+"incident_date": "2026-05-05T00:00:00.000"
+},
+{
+"latitude": 37.75807,
+"longitude": -122.43624,
+"incident_category": "Robbery",
+"incident_date": "2026-06-06T00:00:00.000"
+},
+{
+"latitude": 37.76172,
+"longitude": -122.43914,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-07-07T00:00:00.000"
+},
+{
+"latitude": 37.76051,
+"longitude": -122.43001,
+"incident_category": "Burglary",
+"incident_date": "2026-08-08T00:00:00.000"
+},
+{
+"latitude": 37.76281,
+"longitude": -122.43553,
+"incident_category": "Assault",
+"incident_date": "2026-09-09T00:00:00.000"
+},
+{
+"latitude": 37.76126,
+"longitude": -122.43542,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-10-10T00:00:00.000"
+},
+{
+"latitude": 37.76077,
+"longitude": -122.43244,
+"incident_category": "Vandalism",
+"incident_date": "2026-11-11T00:00:00.000"
+},
+{
+"latitude": 37.76064,
+"longitude": -122.44342,
+"incident_category": "Robbery",
+"incident_date": "2026-01-12T00:00:00.000"
+},
+{
+"latitude": 37.76084,
+"longitude": -122.43811,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-02-13T00:00:00.000"
+},
+{
+"latitude": 37.76272,
+"longitude": -122.43714,
+"incident_category": "Burglary",
+"incident_date": "2026-03-14T00:00:00.000"
+},
+{
+"latitude": 37.76132,
+"longitude": -122.42738,
+"incident_category": "Assault",
+"incident_date": "2026-04-15T00:00:00.000"
+},
+{
+"latitude": 37.75797,
+"longitude": -122.43894,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-05-16T00:00:00.000"
+},
+{
+"latitude": 37.75695,
+"longitude": -122.44338,
+"incident_category": "Vandalism",
+"incident_date": "2026-06-17T00:00:00.000"
+},
+{
+"latitude": 37.75564,
+"longitude": -122.43372,
+"incident_category": "Robbery",
+"incident_date": "2026-07-18T00:00:00.000"
+},
+{
+"latitude": 37.75911,
+"longitude": -122.44154,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-08-19T00:00:00.000"
+},
+{
+"latitude": 37.75675,
+"longitude": -122.43284,
+"incident_category": "Burglary",
+"incident_date": "2026-09-20T00:00:00.000"
+},
+{
+"latitude": 37.79083,
+"longitude": -122.41738,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-01-01T00:00:00.000"
+},
+{
+"latitude": 37.79393,
+"longitude": -122.41135,
+"incident_category": "Burglary",
+"incident_date": "2026-02-02T00:00:00.000"
+},
+{
+"latitude": 37.79843,
+"longitude": -122.41249,
+"incident_category": "Assault",
+"incident_date": "2026-03-03T00:00:00.000"
+},
+{
+"latitude": 37.7934,
+"longitude": -122.41546,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-04-04T00:00:00.000"
+},
+{
+"latitude": 37.79805,
+"longitude": -122.4111,
+"incident_category": "Vandalism",
+"incident_date": "2026-05-05T00:00:00.000"
+},
+{
+"latitude": 37.79213,
+"longitude": -122.4145,
+"incident_category": "Robbery",
+"incident_date": "2026-06-06T00:00:00.000"
+},
+{
+"latitude": 37.7938,
+"longitude": -122.41592,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-07-07T00:00:00.000"
+},
+{
+"latitude": 37.7916,
+"longitude": -122.42074,
+"incident_category": "Burglary",
+"incident_date": "2026-08-08T00:00:00.000"
+},
+{
+"latitude": 37.7915,
+"longitude": -122.4215,
+"incident_category": "Assault",
+"incident_date": "2026-09-09T00:00:00.000"
+},
+{
+"latitude": 37.79643,
+"longitude": -122.41422,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-10-10T00:00:00.000"
+},
+{
+"latitude": 37.78962,
+"longitude": -122.41121,
+"incident_category": "Vandalism",
+"incident_date": "2026-11-11T00:00:00.000"
+},
+{
+"latitude": 37.7955,
+"longitude": -122.42278,
+"incident_category": "Robbery",
+"incident_date": "2026-01-12T00:00:00.000"
+},
+{
+"latitude": 37.79816,
+"longitude": -122.41327,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-02-13T00:00:00.000"
+},
+{
+"latitude": 37.79878,
+"longitude": -122.42041,
+"incident_category": "Burglary",
+"incident_date": "2026-03-14T00:00:00.000"
+},
+{
+"latitude": 37.79449,
+"longitude": -122.41462,
+"incident_category": "Assault",
+"incident_date": "2026-04-15T00:00:00.000"
+},
+{
+"latitude": 37.79357,
+"longitude": -122.4155,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-05-16T00:00:00.000"
+},
+{
+"latitude": 37.79595,
+"longitude": -122.42133,
+"incident_category": "Vandalism",
+"incident_date": "2026-06-17T00:00:00.000"
+},
+{
+"latitude": 37.78952,
+"longitude": -122.42098,
+"incident_category": "Robbery",
+"incident_date": "2026-07-18T00:00:00.000"
+},
+{
+"latitude": 37.79144,
+"longitude": -122.41822,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-08-19T00:00:00.000"
+},
+{
+"latitude": 37.79403,
+"longitude": -122.41517,
+"incident_category": "Burglary",
+"incident_date": "2026-09-20T00:00:00.000"
+},
+{
+"latitude": 37.79309,
+"longitude": -122.41847,
+"incident_category": "Assault",
+"incident_date": "2026-10-21T00:00:00.000"
+},
+{
+"latitude": 37.79176,
+"longitude": -122.41277,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-11-22T00:00:00.000"
+},
+{
+"latitude": 37.79514,
+"longitude": -122.41575,
+"incident_category": "Vandalism",
+"incident_date": "2026-01-23T00:00:00.000"
+},
+{
+"latitude": 37.7921,
+"longitude": -122.41066,
+"incident_category": "Robbery",
+"incident_date": "2026-02-24T00:00:00.000"
+},
+{
+"latitude": 37.79134,
+"longitude": -122.41383,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-03-25T00:00:00.000"
+},
+{
+"latitude": 37.78423,
+"longitude": -122.39093,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-01-01T00:00:00.000"
+},
+{
+"latitude": 37.78331,
+"longitude": -122.3939,
+"incident_category": "Burglary",
+"incident_date": "2026-02-02T00:00:00.000"
+},
+{
+"latitude": 37.78384,
+"longitude": -122.3893,
+"incident_category": "Assault",
+"incident_date": "2026-03-03T00:00:00.000"
+},
+{
+"latitude": 37.77656,
+"longitude": -122.38766,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-04-04T00:00:00.000"
+},
+{
+"latitude": 37.7785,
+"longitude": -122.38551,
+"incident_category": "Vandalism",
+"incident_date": "2026-05-05T00:00:00.000"
+},
+{
+"latitude": 37.7791,
+"longitude": -122.39058,
+"incident_category": "Robbery",
+"incident_date": "2026-06-06T00:00:00.000"
+},
+{
+"latitude": 37.78179,
+"longitude": -122.39116,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-07-07T00:00:00.000"
+},
+{
+"latitude": 37.78173,
+"longitude": -122.39194,
+"incident_category": "Burglary",
+"incident_date": "2026-08-08T00:00:00.000"
+},
+{
+"latitude": 37.78288,
+"longitude": -122.38998,
+"incident_category": "Assault",
+"incident_date": "2026-09-09T00:00:00.000"
+},
+{
+"latitude": 37.78159,
+"longitude": -122.39963,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-10-10T00:00:00.000"
+},
+{
+"latitude": 37.78425,
+"longitude": -122.38989,
+"incident_category": "Vandalism",
+"incident_date": "2026-11-11T00:00:00.000"
+},
+{
+"latitude": 37.77601,
+"longitude": -122.38967,
+"incident_category": "Robbery",
+"incident_date": "2026-01-12T00:00:00.000"
+},
+{
+"latitude": 37.78231,
+"longitude": -122.38625,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-02-13T00:00:00.000"
+},
+{
+"latitude": 37.77797,
+"longitude": -122.38459,
+"incident_category": "Burglary",
+"incident_date": "2026-03-14T00:00:00.000"
+},
+{
+"latitude": 37.78055,
+"longitude": -122.38162,
+"incident_category": "Assault",
+"incident_date": "2026-04-15T00:00:00.000"
+},
+{
+"latitude": 37.78059,
+"longitude": -122.38762,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-05-16T00:00:00.000"
+},
+{
+"latitude": 37.77997,
+"longitude": -122.39391,
+"incident_category": "Vandalism",
+"incident_date": "2026-06-17T00:00:00.000"
+},
+{
+"latitude": 37.78407,
+"longitude": -122.38683,
+"incident_category": "Robbery",
+"incident_date": "2026-07-18T00:00:00.000"
+},
+{
+"latitude": 37.77491,
+"longitude": -122.3881,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-01-01T00:00:00.000"
+},
+{
+"latitude": 37.769,
+"longitude": -122.39692,
+"incident_category": "Burglary",
+"incident_date": "2026-02-02T00:00:00.000"
+},
+{
+"latitude": 37.76878,
+"longitude": -122.39346,
+"incident_category": "Assault",
+"incident_date": "2026-03-03T00:00:00.000"
+},
+{
+"latitude": 37.76832,
+"longitude": -122.38906,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-04-04T00:00:00.000"
+},
+{
+"latitude": 37.77152,
+"longitude": -122.39204,
+"incident_category": "Vandalism",
+"incident_date": "2026-05-05T00:00:00.000"
+},
+{
+"latitude": 37.77108,
+"longitude": -122.39161,
+"incident_category": "Robbery",
+"incident_date": "2026-06-06T00:00:00.000"
+},
+{
+"latitude": 37.7712,
+"longitude": -122.38847,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-07-07T00:00:00.000"
+},
+{
+"latitude": 37.77329,
+"longitude": -122.3935,
+"incident_category": "Burglary",
+"incident_date": "2026-08-08T00:00:00.000"
+},
+{
+"latitude": 37.76638,
+"longitude": -122.3861,
+"incident_category": "Assault",
+"incident_date": "2026-09-09T00:00:00.000"
+},
+{
+"latitude": 37.77092,
+"longitude": -122.38723,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-10-10T00:00:00.000"
+},
+{
+"latitude": 37.766,
+"longitude": -122.39225,
+"incident_category": "Vandalism",
+"incident_date": "2026-11-11T00:00:00.000"
+},
+{
+"latitude": 37.77068,
+"longitude": -122.39615,
+"incident_category": "Robbery",
+"incident_date": "2026-01-12T00:00:00.000"
+},
+{
+"latitude": 37.76916,
+"longitude": -122.38856,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-02-13T00:00:00.000"
+},
+{
+"latitude": 37.77362,
+"longitude": -122.38552,
+"incident_category": "Burglary",
+"incident_date": "2026-03-14T00:00:00.000"
+},
+{
+"latitude": 37.72198,
+"longitude": -122.4321,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-01-01T00:00:00.000"
+},
+{
+"latitude": 37.72586,
+"longitude": -122.42391,
+"incident_category": "Burglary",
+"incident_date": "2026-02-02T00:00:00.000"
+},
+{
+"latitude": 37.72494,
+"longitude": -122.43176,
+"incident_category": "Assault",
+"incident_date": "2026-03-03T00:00:00.000"
+},
+{
+"latitude": 37.72659,
+"longitude": -122.42443,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-04-04T00:00:00.000"
+},
+{
+"latitude": 37.72595,
+"longitude": -122.4289,
+"incident_category": "Vandalism",
+"incident_date": "2026-05-05T00:00:00.000"
+},
+{
+"latitude": 37.72525,
+"longitude": -122.42443,
+"incident_category": "Robbery",
+"incident_date": "2026-06-06T00:00:00.000"
+},
+{
+"latitude": 37.72284,
+"longitude": -122.43365,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-07-07T00:00:00.000"
+},
+{
+"latitude": 37.72532,
+"longitude": -122.42552,
+"incident_category": "Burglary",
+"incident_date": "2026-08-08T00:00:00.000"
+},
+{
+"latitude": 37.72444,
+"longitude": -122.42409,
+"incident_category": "Assault",
+"incident_date": "2026-09-09T00:00:00.000"
+},
+{
+"latitude": 37.72276,
+"longitude": -122.42749,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-10-10T00:00:00.000"
+},
+{
+"latitude": 37.72355,
+"longitude": -122.4252,
+"incident_category": "Vandalism",
+"incident_date": "2026-11-11T00:00:00.000"
+},
+{
+"latitude": 37.72887,
+"longitude": -122.42808,
+"incident_category": "Robbery",
+"incident_date": "2026-01-12T00:00:00.000"
+},
+{
+"latitude": 37.73015,
+"longitude": -122.42185,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-02-13T00:00:00.000"
+},
+{
+"latitude": 37.72661,
+"longitude": -122.42515,
+"incident_category": "Burglary",
+"incident_date": "2026-03-14T00:00:00.000"
+},
+{
+"latitude": 37.72936,
+"longitude": -122.42783,
+"incident_category": "Assault",
+"incident_date": "2026-04-15T00:00:00.000"
+},
+{
+"latitude": 37.72409,
+"longitude": -122.43092,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-05-16T00:00:00.000"
+},
+{
+"latitude": 37.80432,
+"longitude": -122.43129,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-01-01T00:00:00.000"
+},
+{
+"latitude": 37.80449,
+"longitude": -122.43452,
+"incident_category": "Burglary",
+"incident_date": "2026-02-02T00:00:00.000"
+},
+{
+"latitude": 37.80244,
+"longitude": -122.43541,
+"incident_category": "Assault",
+"incident_date": "2026-03-03T00:00:00.000"
+},
+{
+"latitude": 37.79901,
+"longitude": -122.43233,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-04-04T00:00:00.000"
+},
+{
+"latitude": 37.80185,
+"longitude": -122.43987,
+"incident_category": "Vandalism",
+"incident_date": "2026-05-05T00:00:00.000"
+},
+{
+"latitude": 37.8009,
+"longitude": -122.43889,
+"incident_category": "Robbery",
+"incident_date": "2026-06-06T00:00:00.000"
+},
+{
+"latitude": 37.80539,
+"longitude": -122.4323,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-07-07T00:00:00.000"
+},
+{
+"latitude": 37.7992,
+"longitude": -122.43276,
+"incident_category": "Burglary",
+"incident_date": "2026-08-08T00:00:00.000"
+},
+{
+"latitude": 37.80549,
+"longitude": -122.43803,
+"incident_category": "Assault",
+"incident_date": "2026-09-09T00:00:00.000"
+},
+{
+"latitude": 37.79884,
+"longitude": -122.43861,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-10-10T00:00:00.000"
+},
+{
+"latitude": 37.80123,
+"longitude": -122.4348,
+"incident_category": "Vandalism",
+"incident_date": "2026-11-11T00:00:00.000"
+},
+{
+"latitude": 37.802,
+"longitude": -122.4431,
+"incident_category": "Robbery",
+"incident_date": "2026-01-12T00:00:00.000"
+},
+{
+"latitude": 37.76115,
+"longitude": -122.40627,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-01-01T00:00:00.000"
+},
+{
+"latitude": 37.76304,
+"longitude": -122.40512,
+"incident_category": "Burglary",
+"incident_date": "2026-02-02T00:00:00.000"
+},
+{
+"latitude": 37.75856,
+"longitude": -122.40389,
+"incident_category": "Assault",
+"incident_date": "2026-03-03T00:00:00.000"
+},
+{
+"latitude": 37.75898,
+"longitude": -122.39636,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-04-04T00:00:00.000"
+},
+{
+"latitude": 37.76289,
+"longitude": -122.39879,
+"incident_category": "Vandalism",
+"incident_date": "2026-05-05T00:00:00.000"
+},
+{
+"latitude": 37.76139,
+"longitude": -122.40632,
+"incident_category": "Robbery",
+"incident_date": "2026-06-06T00:00:00.000"
+},
+{
+"latitude": 37.75904,
+"longitude": -122.40283,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-07-07T00:00:00.000"
+},
+{
+"latitude": 37.75776,
+"longitude": -122.39912,
+"incident_category": "Burglary",
+"incident_date": "2026-08-08T00:00:00.000"
+},
+{
+"latitude": 37.75842,
+"longitude": -122.40338,
+"incident_category": "Assault",
+"incident_date": "2026-09-09T00:00:00.000"
+},
+{
+"latitude": 37.75758,
+"longitude": -122.4081,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-10-10T00:00:00.000"
+},
+{
+"latitude": 37.76217,
+"longitude": -122.39624,
+"incident_category": "Vandalism",
+"incident_date": "2026-11-11T00:00:00.000"
+},
+{
+"latitude": 37.76099,
+"longitude": -122.40432,
+"incident_category": "Robbery",
+"incident_date": "2026-01-12T00:00:00.000"
+},
+{
+"latitude": 37.75243,
+"longitude": -122.38839,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-01-01T00:00:00.000"
+},
+{
+"latitude": 37.76341,
+"longitude": -122.38796,
+"incident_category": "Burglary",
+"incident_date": "2026-02-02T00:00:00.000"
+},
+{
+"latitude": 37.7626,
+"longitude": -122.38383,
+"incident_category": "Assault",
+"incident_date": "2026-03-03T00:00:00.000"
+},
+{
+"latitude": 37.76316,
+"longitude": -122.39054,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-04-04T00:00:00.000"
+},
+{
+"latitude": 37.76295,
+"longitude": -122.38629,
+"incident_category": "Vandalism",
+"incident_date": "2026-05-05T00:00:00.000"
+},
+{
+"latitude": 37.7557,
+"longitude": -122.39042,
+"incident_category": "Robbery",
+"incident_date": "2026-06-06T00:00:00.000"
+},
+{
+"latitude": 37.75601,
+"longitude": -122.38938,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-07-07T00:00:00.000"
+},
+{
+"latitude": 37.76162,
+"longitude": -122.39274,
+"incident_category": "Burglary",
+"incident_date": "2026-08-08T00:00:00.000"
+},
+{
+"latitude": 37.75424,
+"longitude": -122.38446,
+"incident_category": "Assault",
+"incident_date": "2026-09-09T00:00:00.000"
+},
+{
+"latitude": 37.76106,
+"longitude": -122.38385,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-10-10T00:00:00.000"
+},
+{
+"latitude": 37.75629,
+"longitude": -122.38529,
+"incident_category": "Vandalism",
+"incident_date": "2026-11-11T00:00:00.000"
+},
+{
+"latitude": 37.76581,
+"longitude": -122.38198,
+"incident_category": "Robbery",
+"incident_date": "2026-01-12T00:00:00.000"
+},
+{
+"latitude": 37.80051,
+"longitude": -122.41846,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-01-01T00:00:00.000"
+},
+{
+"latitude": 37.80067,
+"longitude": -122.41591,
+"incident_category": "Burglary",
+"incident_date": "2026-02-02T00:00:00.000"
+},
+{
+"latitude": 37.80401,
+"longitude": -122.4191,
+"incident_category": "Assault",
+"incident_date": "2026-03-03T00:00:00.000"
+},
+{
+"latitude": 37.79729,
+"longitude": -122.41681,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-04-04T00:00:00.000"
+},
+{
+"latitude": 37.79978,
+"longitude": -122.4172,
+"incident_category": "Vandalism",
+"incident_date": "2026-05-05T00:00:00.000"
+},
+{
+"latitude": 37.80184,
+"longitude": -122.41372,
+"incident_category": "Robbery",
+"incident_date": "2026-06-06T00:00:00.000"
+},
+{
+"latitude": 37.80429,
+"longitude": -122.42098,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-07-07T00:00:00.000"
+},
+{
+"latitude": 37.80208,
+"longitude": -122.41323,
+"incident_category": "Burglary",
+"incident_date": "2026-08-08T00:00:00.000"
+},
+{
+"latitude": 37.7996,
+"longitude": -122.41788,
+"incident_category": "Assault",
+"incident_date": "2026-09-09T00:00:00.000"
+},
+{
+"latitude": 37.80443,
+"longitude": -122.415,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-10-10T00:00:00.000"
+},
+{
+"latitude": 37.79395,
+"longitude": -122.44282,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-01-01T00:00:00.000"
+},
+{
+"latitude": 37.78897,
+"longitude": -122.43733,
+"incident_category": "Burglary",
+"incident_date": "2026-02-02T00:00:00.000"
+},
+{
+"latitude": 37.79358,
+"longitude": -122.42928,
+"incident_category": "Assault",
+"incident_date": "2026-03-03T00:00:00.000"
+},
+{
+"latitude": 37.79009,
+"longitude": -122.43422,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-04-04T00:00:00.000"
+},
+{
+"latitude": 37.79466,
+"longitude": -122.44405,
+"incident_category": "Vandalism",
+"incident_date": "2026-05-05T00:00:00.000"
+},
+{
+"latitude": 37.79021,
+"longitude": -122.43762,
+"incident_category": "Robbery",
+"incident_date": "2026-06-06T00:00:00.000"
+},
+{
+"latitude": 37.79112,
+"longitude": -122.43874,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-07-07T00:00:00.000"
+},
+{
+"latitude": 37.79382,
+"longitude": -122.44103,
+"incident_category": "Burglary",
+"incident_date": "2026-08-08T00:00:00.000"
+},
+{
+"latitude": 37.78151,
+"longitude": -122.46623,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-01-01T00:00:00.000"
+},
+{
+"latitude": 37.77867,
+"longitude": -122.46212,
+"incident_category": "Burglary",
+"incident_date": "2026-02-02T00:00:00.000"
+},
+{
+"latitude": 37.77859,
+"longitude": -122.46299,
+"incident_category": "Assault",
+"incident_date": "2026-03-03T00:00:00.000"
+},
+{
+"latitude": 37.78468,
+"longitude": -122.46391,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-04-04T00:00:00.000"
+},
+{
+"latitude": 37.77979,
+"longitude": -122.46143,
+"incident_category": "Vandalism",
+"incident_date": "2026-05-05T00:00:00.000"
+},
+{
+"latitude": 37.77918,
+"longitude": -122.46021,
+"incident_category": "Robbery",
+"incident_date": "2026-06-06T00:00:00.000"
+},
+{
+"latitude": 37.77661,
+"longitude": -122.46184,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-07-07T00:00:00.000"
+},
+{
+"latitude": 37.77877,
+"longitude": -122.4668,
+"incident_category": "Burglary",
+"incident_date": "2026-08-08T00:00:00.000"
+},
+{
+"latitude": 37.78516,
+"longitude": -122.46698,
+"incident_category": "Assault",
+"incident_date": "2026-09-09T00:00:00.000"
+},
+{
+"latitude": 37.78512,
+"longitude": -122.4617,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-10-10T00:00:00.000"
+},
+{
+"latitude": 37.76657,
+"longitude": -122.46942,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-01-01T00:00:00.000"
+},
+{
+"latitude": 37.76586,
+"longitude": -122.4609,
+"incident_category": "Burglary",
+"incident_date": "2026-02-02T00:00:00.000"
+},
+{
+"latitude": 37.76217,
+"longitude": -122.46645,
+"incident_category": "Assault",
+"incident_date": "2026-03-03T00:00:00.000"
+},
+{
+"latitude": 37.76938,
+"longitude": -122.46538,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-04-04T00:00:00.000"
+},
+{
+"latitude": 37.76132,
+"longitude": -122.4682,
+"incident_category": "Vandalism",
+"incident_date": "2026-05-05T00:00:00.000"
+},
+{
+"latitude": 37.76375,
+"longitude": -122.46484,
+"incident_category": "Robbery",
+"incident_date": "2026-06-06T00:00:00.000"
+},
+{
+"latitude": 37.763,
+"longitude": -122.45997,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-07-07T00:00:00.000"
+},
+{
+"latitude": 37.76158,
+"longitude": -122.46434,
+"incident_category": "Burglary",
+"incident_date": "2026-08-08T00:00:00.000"
+},
+{
+"latitude": 37.76659,
+"longitude": -122.46951,
+"incident_category": "Assault",
+"incident_date": "2026-09-09T00:00:00.000"
+},
+{
+"latitude": 37.75311,
+"longitude": -122.42729,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-01-01T00:00:00.000"
+},
+{
+"latitude": 37.74641,
+"longitude": -122.43754,
+"incident_category": "Burglary",
+"incident_date": "2026-02-02T00:00:00.000"
+},
+{
+"latitude": 37.74729,
+"longitude": -122.44016,
+"incident_category": "Assault",
+"incident_date": "2026-03-03T00:00:00.000"
+},
+{
+"latitude": 37.75147,
+"longitude": -122.4402,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-04-04T00:00:00.000"
+},
+{
+"latitude": 37.7516,
+"longitude": -122.42861,
+"incident_category": "Vandalism",
+"incident_date": "2026-05-05T00:00:00.000"
+},
+{
+"latitude": 37.74568,
+"longitude": -122.43481,
+"incident_category": "Robbery",
+"incident_date": "2026-06-06T00:00:00.000"
+},
+{
+"latitude": 37.73563,
+"longitude": -122.41277,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-01-01T00:00:00.000"
+},
+{
+"latitude": 37.73894,
+"longitude": -122.41643,
+"incident_category": "Burglary",
+"incident_date": "2026-02-02T00:00:00.000"
+},
+{
+"latitude": 37.74115,
+"longitude": -122.41359,
+"incident_category": "Assault",
+"incident_date": "2026-03-03T00:00:00.000"
+},
+{
+"latitude": 37.74003,
+"longitude": -122.41545,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-04-04T00:00:00.000"
+},
+{
+"latitude": 37.73947,
+"longitude": -122.4151,
+"incident_category": "Vandalism",
+"incident_date": "2026-05-05T00:00:00.000"
+},
+{
+"latitude": 37.73772,
+"longitude": -122.41528,
+"incident_category": "Robbery",
+"incident_date": "2026-06-06T00:00:00.000"
+},
+{
+"latitude": 37.73559,
+"longitude": -122.41722,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-07-07T00:00:00.000"
+},
+{
+"latitude": 37.74636,
+"longitude": -122.41522,
+"incident_category": "Burglary",
+"incident_date": "2026-08-08T00:00:00.000"
+},
+{
+"latitude": 37.73047,
+"longitude": -122.4321,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-01-01T00:00:00.000"
+},
+{
+"latitude": 37.73128,
+"longitude": -122.43878,
+"incident_category": "Burglary",
+"incident_date": "2026-02-02T00:00:00.000"
+},
+{
+"latitude": 37.73194,
+"longitude": -122.43042,
+"incident_category": "Assault",
+"incident_date": "2026-03-03T00:00:00.000"
+},
+{
+"latitude": 37.73507,
+"longitude": -122.43334,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-04-04T00:00:00.000"
+},
+{
+"latitude": 37.73141,
+"longitude": -122.43678,
+"incident_category": "Vandalism",
+"incident_date": "2026-05-05T00:00:00.000"
+},
+{
+"latitude": 37.75918,
+"longitude": -122.49354,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-01-01T00:00:00.000"
+},
+{
+"latitude": 37.75274,
+"longitude": -122.50179,
+"incident_category": "Burglary",
+"incident_date": "2026-02-02T00:00:00.000"
+},
+{
+"latitude": 37.75156,
+"longitude": -122.48574,
+"incident_category": "Assault",
+"incident_date": "2026-03-03T00:00:00.000"
+},
+{
+"latitude": 37.75218,
+"longitude": -122.49467,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-04-04T00:00:00.000"
+},
+{
+"latitude": 37.75599,
+"longitude": -122.49495,
+"incident_category": "Vandalism",
+"incident_date": "2026-05-05T00:00:00.000"
+},
+{
+"latitude": 37.77692,
+"longitude": -122.49981,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-01-01T00:00:00.000"
+},
+{
+"latitude": 37.77476,
+"longitude": -122.48909,
+"incident_category": "Burglary",
+"incident_date": "2026-02-02T00:00:00.000"
+},
+{
+"latitude": 37.77558,
+"longitude": -122.49204,
+"incident_category": "Assault",
+"incident_date": "2026-03-03T00:00:00.000"
+},
+{
+"latitude": 37.77296,
+"longitude": -122.49596,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-04-04T00:00:00.000"
+},
+{
+"latitude": 37.77843,
+"longitude": -122.49137,
+"incident_category": "Vandalism",
+"incident_date": "2026-05-05T00:00:00.000"
+},
+{
+"latitude": 37.73886,
+"longitude": -122.48592,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-01-01T00:00:00.000"
+},
+{
+"latitude": 37.74308,
+"longitude": -122.49058,
+"incident_category": "Burglary",
+"incident_date": "2026-02-02T00:00:00.000"
+},
+{
+"latitude": 37.74334,
+"longitude": -122.49114,
+"incident_category": "Assault",
+"incident_date": "2026-03-03T00:00:00.000"
+},
+{
+"latitude": 37.73977,
+"longitude": -122.48807,
+"incident_category": "Motor Vehicle Theft",
+"incident_date": "2026-04-04T00:00:00.000"
+},
+{
+"latitude": 37.7444,
+"longitude": -122.44838,
+"incident_category": "Larceny Theft",
+"incident_date": "2026-01-01T00:00:00.000"
+},
+{
+"latitude": 37.7492,
+"longitude": -122.45312,
+"incident_category": "Burglary",
+"incident_date": "2026-02-02T00:00:00.000"
+},
+{
+"latitude": 37.75081,
+"longitude": -122.44533,
+"incident_category": "Assault",
+"incident_date": "2026-03-03T00:00:00.000"
+}
+]
+}

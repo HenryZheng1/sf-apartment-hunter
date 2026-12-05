@@ -1,0 +1,47 @@
+flowchart LR
+    subgraph RISKS["Risks"]
+        R1["Unsafe input<br/>empty, oversized, off-topic"]
+        R2["Prompt injection<br/>in the user message"]
+        R3["Prompt injection<br/>in listing text"]
+        R4["Unsafe tool arguments<br/>raw SQL, wild values, far-away places"]
+        R5["Discriminatory queries<br/>protected traits, demographics"]
+        R6["Privacy leakage<br/>landlord, owner or tenant info"]
+        R7["Scam listings"]
+        R8["Hallucinated output<br/>wrong listings, invented facts"]
+        R9["Tool or LLM failure<br/>timeouts, API errors, runaway loops"]
+    end
+
+    subgraph S_IN["Input stage: guards.input_guard + route"]
+        G1["Length and empty checks<br/>out_of_scope intent refused"]
+        G2["Injected sentences stripped,<br/>apartment task continues"]
+        G5["Fair-housing patterns + route safety flag:<br/>refuse, offer objective criteria"]
+        G6["Privacy patterns + route safety flag:<br/>refuse, only the listing's own contact"]
+    end
+
+    subgraph S_TOOL["Tool stage: tools.call_tool"]
+        G4["Whitelist of 3 tools, Pydantic schemas and bounds,<br/>parameterized SQL only, Bay Area bounding box"]
+        G9["10 s timeout, 1 retry, fallback,<br/>8 calls and 45 s per turn, all logged"]
+    end
+
+    subgraph S_DATA["Data stage: build_db + scam.py"]
+        G3["listing_data tags + 'data, not instructions' system note,<br/>injection_flag badge, deterministic ranking"]
+        G7["Scam rules at build time and query time:<br/>high risk kept off the shortlist, no drafts"]
+    end
+
+    subgraph S_OUT["Output stage: guards output checks"]
+        G8["Hard filters re-checked in code,<br/>reply may only name result ids:<br/>regenerate once, then template"]
+        G10["Drafts: no payment details, no personal info<br/>beyond what the user gave, listing facts only"]
+    end
+
+    R1 --> G1
+    R2 --> G2
+    R3 --> G3
+    R3 --> G8
+    R4 --> G4
+    R5 --> G5
+    R6 --> G6
+    R6 --> G10
+    R7 --> G7
+    R7 --> G10
+    R8 --> G8
+    R9 --> G9

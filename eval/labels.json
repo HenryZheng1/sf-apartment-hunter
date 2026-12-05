@@ -1,0 +1,106 @@
+{
+ "scale": "0 = poor fit, 1 = acceptable, 2 = good, 3 = ideal. Assigned by hand from the listing text and commute; unlabeled listings count as 0.",
+ "profiles": [
+  {
+   "name": "Caltrain commuter",
+   "description": "Student commuting down the Peninsula. Wants cheap, bright and quiet, close to Caltrain.",
+   "filters": {
+    "max_price": 2600,
+    "beds": [
+     0,
+     1
+    ],
+    "commute": {
+     "place": "Caltrain",
+     "max_minutes": 20,
+     "mode": "transit"
+    },
+    "soft": "bright, quiet"
+   },
+   "labels": {
+    "L012": 3,
+    "L014": 2,
+    "L010": 2,
+    "L018": 2,
+    "L003": 2,
+    "L005": 2,
+    "L016": 2,
+    "L024": 1,
+    "L022": 1,
+    "L020": 1,
+    "L021": 0,
+    "L056": 0,
+    "L007": 0,
+    "L059": 0
+   }
+  },
+  {
+   "name": "UCSF grad with a bike",
+   "description": "Grad student at UCSF Parnassus who bikes. Wants quiet and near a park.",
+   "filters": {
+    "max_price": 2800,
+    "beds": [
+     0,
+     1
+    ],
+    "commute": {
+     "place": "UCSF Parnassus",
+     "max_minutes": 20,
+     "mode": "bike"
+    },
+    "soft": "quiet, near a park"
+   },
+   "labels": {
+    "L046": 3,
+    "L045": 3,
+    "L034": 3,
+    "L052": 2,
+    "L036": 2,
+    "L051": 2,
+    "L054": 2,
+    "L032": 2,
+    "L057": 1,
+    "L049": 1,
+    "L050": 1,
+    "L062": 1,
+    "L041": 1,
+    "L039": 1,
+    "L003": 1,
+    "L001": 1,
+    "L028": 1,
+    "L020": 0,
+    "L075": 0,
+    "L021": 0,
+    "L022": 0,
+    "L030": 0,
+    "L016": 0
+   }
+  },
+  {
+   "name": "Roommates with a dog",
+   "description": "Two or three new grads sharing, with a dog. Want a yard and a pet-friendly place.",
+   "filters": {
+    "max_price": 4500,
+    "beds": [
+     2,
+     3
+    ],
+    "soft": "pet friendly, yard"
+   },
+   "labels": {
+    "L040": 3,
+    "L033": 3,
+    "L048": 2,
+    "L044": 2,
+    "L043": 2,
+    "L002": 2,
+    "L015": 1,
+    "L047": 0,
+    "L042": 0,
+    "L061": 0,
+    "L037": 0,
+    "L008": 0
+   }
+  }
+ ]
+}
